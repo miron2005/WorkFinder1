@@ -1,0 +1,1510 @@
+2025-10-30 22:43:11,249 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 22:43:11,250 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 22:43:11,250 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-30 22:43:11,256 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-30 22:43:11,768 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-30 22:43:11,768 - aiogram.dispatcher - INFO - Start polling
+2025-10-30 22:43:11,839 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 22:43:33,212 - aiogram.event - INFO - Update id=338105085 is handled. Duration 376 ms by bot id=8452996400
+2025-10-30 22:43:36,819 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-30 22:43:37,008 - aiogram.event - INFO - Update id=338105086 is handled. Duration 193 ms by bot id=8452996400
+2025-10-30 22:43:51,037 - aiogram.event - INFO - Update id=338105087 is handled. Duration 201 ms by bot id=8452996400
+2025-10-30 22:44:00,139 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-30 22:44:00,241 - aiogram.event - INFO - Update id=338105088 is handled. Duration 104 ms by bot id=8452996400
+2025-10-30 22:44:03,962 - aiogram.event - INFO - Update id=338105089 is handled. Duration 106 ms by bot id=8452996400
+2025-10-30 22:44:05,539 - aiogram.event - INFO - Update id=338105090 is handled. Duration 203 ms by bot id=8452996400
+2025-10-30 22:46:24,673 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 22:46:24,674 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 22:46:24,674 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-30 22:46:24,680 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-30 22:46:25,268 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-30 22:46:25,268 - aiogram.dispatcher - INFO - Start polling
+2025-10-30 22:46:25,355 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 22:46:25,421 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:46:25,421 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8452996400)
+2025-10-30 22:46:29,539 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:46:29,539 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8452996400)
+2025-10-30 22:46:30,609 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:46:30,609 - aiogram.dispatcher - WARNING - Sleep for 1.226739 seconds and try again... (tryings = 1, bot id = 8452996400)
+2025-10-30 22:46:31,743 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8452996400)
+2025-10-30 22:46:32,173 - aiogram.event - INFO - Update id=338105091 is handled. Duration 422 ms by bot id=8452996400
+2025-10-30 22:46:34,513 - aiogram.dispatcher - INFO - Connection established (tryings = 2, bot id = 8452996400)
+2025-10-30 22:46:34,529 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-30 22:46:34,619 - aiogram.event - INFO - Update id=338105092 is handled. Duration 99 ms by bot id=8452996400
+2025-10-30 22:46:35,024 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:46:35,025 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8452996400)
+2025-10-30 22:46:36,102 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:46:36,102 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8452996400)
+2025-10-30 22:46:37,990 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8452996400)
+2025-10-30 22:46:38,174 - aiogram.event - INFO - Update id=338105093 is handled. Duration 182 ms by bot id=8452996400
+2025-10-30 22:46:40,242 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:46:40,243 - aiogram.dispatcher - WARNING - Sleep for 1.221823 seconds and try again... (tryings = 1, bot id = 8452996400)
+2025-10-30 22:46:41,531 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:46:41,532 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8452996400)
+2025-10-30 22:46:45,668 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:46:45,668 - aiogram.dispatcher - WARNING - Sleep for 1.564186 seconds and try again... (tryings = 2, bot id = 8452996400)
+2025-10-30 22:46:47,307 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:46:47,307 - aiogram.dispatcher - WARNING - Sleep for 1.421975 seconds and try again... (tryings = 1, bot id = 8452996400)
+2025-10-30 22:46:51,811 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:46:51,811 - aiogram.dispatcher - WARNING - Sleep for 2.218318 seconds and try again... (tryings = 3, bot id = 8452996400)
+2025-10-30 22:46:54,104 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:46:54,106 - aiogram.dispatcher - WARNING - Sleep for 1.644866 seconds and try again... (tryings = 2, bot id = 8452996400)
+2025-10-30 22:46:58,825 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:46:58,826 - aiogram.dispatcher - WARNING - Sleep for 2.892752 seconds and try again... (tryings = 4, bot id = 8452996400)
+2025-10-30 22:47:01,788 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:47:01,788 - aiogram.dispatcher - WARNING - Sleep for 2.238664 seconds and try again... (tryings = 3, bot id = 8452996400)
+2025-10-30 22:47:07,098 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:47:07,098 - aiogram.dispatcher - WARNING - Sleep for 3.804129 seconds and try again... (tryings = 5, bot id = 8452996400)
+2025-10-30 22:47:10,970 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:47:10,970 - aiogram.dispatcher - WARNING - Sleep for 2.951895 seconds and try again... (tryings = 4, bot id = 8452996400)
+2025-10-30 22:47:12,784 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2025-10-30 22:47:12,784 - aiogram.dispatcher - INFO - Polling stopped for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 22:47:12,784 - aiogram.dispatcher - INFO - Polling stopped
+2025-10-30 22:47:13,036 - __main__ - INFO - 👋 Бот остановлен
+2025-10-30 22:47:17,110 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 22:47:17,110 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 22:47:17,111 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-30 22:47:17,117 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-30 22:47:17,568 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-30 22:47:17,569 - aiogram.dispatcher - INFO - Start polling
+2025-10-30 22:47:17,642 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 22:47:17,717 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:47:17,717 - aiogram.dispatcher - WARNING - Sleep for 3.891688 seconds and try again... (tryings = 5, bot id = 8452996400)
+2025-10-30 22:47:21,719 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:47:21,719 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8452996400)
+2025-10-30 22:47:25,796 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:47:25,800 - aiogram.dispatcher - WARNING - Sleep for 4.746136 seconds and try again... (tryings = 6, bot id = 8452996400)
+2025-10-30 22:47:25,848 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8452996400)
+2025-10-30 22:47:26,218 - aiogram.event - INFO - Update id=338105094 is handled. Duration 370 ms by bot id=8452996400
+2025-10-30 22:47:27,244 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-30 22:47:27,611 - aiogram.event - INFO - Update id=338105095 is handled. Duration 368 ms by bot id=8452996400
+2025-10-30 22:47:30,666 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:47:30,666 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8452996400)
+2025-10-30 22:47:34,822 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:47:34,822 - aiogram.dispatcher - WARNING - Sleep for 4.921854 seconds and try again... (tryings = 7, bot id = 8452996400)
+2025-10-30 22:47:39,174 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8452996400)
+2025-10-30 22:47:39,292 - aiogram.event - INFO - Update id=338105096 is handled. Duration 117 ms by bot id=8452996400
+2025-10-30 22:47:39,812 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:47:39,814 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8452996400)
+2025-10-30 22:47:43,936 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:47:43,936 - aiogram.dispatcher - WARNING - Sleep for 4.960687 seconds and try again... (tryings = 8, bot id = 8452996400)
+2025-10-30 22:47:48,970 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:47:48,971 - aiogram.dispatcher - WARNING - Sleep for 1.320333 seconds and try again... (tryings = 1, bot id = 8452996400)
+2025-10-30 22:47:53,433 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:47:53,433 - aiogram.dispatcher - WARNING - Sleep for 4.889865 seconds and try again... (tryings = 9, bot id = 8452996400)
+2025-10-30 22:47:58,393 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:47:58,393 - aiogram.dispatcher - WARNING - Sleep for 1.650773 seconds and try again... (tryings = 2, bot id = 8452996400)
+2025-10-30 22:48:03,173 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 22:48:03,173 - aiogram.dispatcher - WARNING - Sleep for 5.128312 seconds and try again... (tryings = 10, bot id = 8452996400)
+2025-10-30 22:48:03,407 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2025-10-30 22:48:03,407 - aiogram.dispatcher - INFO - Polling stopped for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 22:48:03,407 - aiogram.dispatcher - INFO - Polling stopped
+2025-10-30 22:48:03,659 - __main__ - INFO - 👋 Бот остановлен
+2025-10-30 22:48:27,249 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 22:48:27,250 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 22:48:27,250 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-30 22:48:27,255 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-30 22:48:27,688 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-30 22:48:27,689 - aiogram.dispatcher - INFO - Start polling
+2025-10-30 22:48:27,761 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 22:48:35,232 - aiogram.event - INFO - Update id=338105097 is handled. Duration 366 ms by bot id=8452996400
+2025-10-30 22:48:36,216 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-30 22:48:36,451 - aiogram.event - INFO - Update id=338105098 is handled. Duration 236 ms by bot id=8452996400
+2025-10-30 22:48:40,960 - aiogram.event - INFO - Update id=338105099 is handled. Duration 181 ms by bot id=8452996400
+2025-10-30 22:48:51,787 - aiogram.event - INFO - Update id=338105100 is handled. Duration 91 ms by bot id=8452996400
+2025-10-30 22:48:53,031 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-30 22:48:53,235 - aiogram.event - INFO - Update id=338105101 is handled. Duration 205 ms by bot id=8452996400
+2025-10-30 22:48:55,379 - aiogram.event - INFO - Update id=338105102 is handled. Duration 505 ms by bot id=8452996400
+2025-10-30 22:49:18,367 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2025-10-30 22:49:18,367 - aiogram.dispatcher - INFO - Polling stopped for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 22:49:18,367 - aiogram.dispatcher - INFO - Polling stopped
+2025-10-30 22:49:18,619 - __main__ - INFO - 👋 Бот остановлен
+2025-10-30 22:49:33,145 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 22:49:33,146 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 22:49:33,146 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-30 22:49:33,152 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-30 22:49:33,784 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-30 22:49:33,784 - aiogram.dispatcher - INFO - Start polling
+2025-10-30 22:49:33,915 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 22:49:38,788 - aiogram.event - INFO - Update id=338105103 is handled. Duration 335 ms by bot id=8452996400
+2025-10-30 22:49:39,727 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-30 22:49:39,978 - aiogram.event - INFO - Update id=338105104 is handled. Duration 253 ms by bot id=8452996400
+2025-10-30 22:50:01,310 - aiogram.event - INFO - Update id=338105105 is handled. Duration 115 ms by bot id=8452996400
+2025-10-30 22:53:13,382 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 22:53:13,382 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 22:53:13,383 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-30 22:53:13,389 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-30 22:53:14,118 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-30 22:53:14,118 - aiogram.dispatcher - INFO - Start polling
+2025-10-30 22:53:14,457 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 22:53:19,408 - aiogram.event - INFO - Update id=338105106 is handled. Duration 315 ms by bot id=8452996400
+2025-10-30 22:53:20,335 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-30 22:53:20,336 - handlers.search - INFO - ✅ Состояние установлено: waiting_for_description
+2025-10-30 22:53:21,029 - aiogram.event - INFO - Update id=338105107 is handled. Duration 697 ms by bot id=8452996400
+2025-10-30 22:53:26,228 - aiogram.event - INFO - Update id=338105108 is handled. Duration 128 ms by bot id=8452996400
+2025-10-30 22:56:52,300 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 22:56:52,301 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 22:56:52,301 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-30 22:56:52,307 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-30 22:56:52,711 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-30 22:56:52,711 - aiogram.dispatcher - INFO - Start polling
+2025-10-30 22:56:52,779 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 22:56:56,518 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-30 22:56:56,518 - handlers.search - INFO - ✅ Состояние установлено: waiting_for_description
+2025-10-30 22:56:57,020 - aiogram.event - INFO - Update id=338105109 is handled. Duration 502 ms by bot id=8452996400
+2025-10-30 22:57:02,710 - aiogram.event - INFO - Update id=338105110 is handled. Duration 189 ms by bot id=8452996400
+2025-10-30 22:59:17,165 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 22:59:17,166 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 22:59:17,168 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-30 22:59:17,175 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-30 22:59:17,572 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-30 22:59:17,573 - aiogram.dispatcher - INFO - Start polling
+2025-10-30 22:59:17,654 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 22:59:19,410 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-30 22:59:19,410 - handlers.search - INFO - ✅ Состояние установлено: waiting_for_description
+2025-10-30 22:59:20,118 - aiogram.event - INFO - Update id=338105111 is handled. Duration 708 ms by bot id=8452996400
+2025-10-30 22:59:23,167 - handlers.search - INFO - 📝 === ВОШЛИ В process_description ===
+2025-10-30 22:59:23,167 - handlers.search - INFO - 📝 Пользователь: 746817432
+2025-10-30 22:59:23,167 - handlers.search - INFO - 📝 Текст: Я разрабатываю Telegram боты на Python, опыт 2 года, хочу работать удаленно, проектная деятельность,
+2025-10-30 22:59:23,307 - handlers.search - INFO - 🤖 Начинаю парсинг...
+2025-10-30 22:59:23,307 - modules.llm_processor - INFO - 📝 Парсинг текста: Я разрабатываю Telegram боты на Python, опыт 2 года, хочу работать удаленно, проектная деятельность,...
+2025-10-30 22:59:24,188 - modules.llm_processor - ERROR - ❌ Ошибка YandexGPT: ❌ Неверный API ключ или токен. Переходу на fallback.
+2025-10-30 22:59:24,189 - modules.llm_processor - INFO - 🔄 Fallback парсер: простое извлечение ключевых слов
+2025-10-30 22:59:24,189 - modules.llm_processor - INFO - ✅ Fallback парсинг завершен: {'main_keyword': 'Я разрабатываю Telegram', 'search_query': 'Я разрабатываю Telegram', 'skills': ['Python', 'Telegram Bot'], 'level': 'Не указан', 'experience': '2', 'location': 'Удаленно', 'remote': 'Да', 'budget_min': 2000, 'budget_max': 4000, 'job_type': 'Проектная', 'currency': 'RUB', 'work_schedule': 'Полный день', 'parsed_at': '2025-10-30T22:59:24.189929'}
+2025-10-30 22:59:24,190 - handlers.search - INFO - ✅ Профиль распарсен: Я разрабатываю Telegram
+2025-10-30 22:59:24,193 - modules.database - ERROR - ❌ Ошибка сохранения профиля: table profiles has no column named profile_data
+2025-10-30 22:59:24,193 - handlers.search - INFO - 🌐 Начинаю поиск вакансий...
+2025-10-30 22:59:24,194 - parsers.vacancy_aggregator - INFO - 🌐 Начинаю поиск по всем источникам: 'Я разрабатываю Telegram'
+2025-10-30 22:59:24,194 - parser.hh - INFO - 🔍 Ищу на HH.ru: 'Я разрабатываю Telegram'
+2025-10-30 22:59:24,203 - parser.kwork - INFO - 🔍 Ищу на Kwork.ru: 'Я разрабатываю Telegram'
+2025-10-30 22:59:24,203 - parser.fl - INFO - 🔍 Ищу на FL.ru: 'Я разрабатываю Telegram'
+2025-10-30 22:59:24,985 - parser.hh - WARNING - ⚠️ Ошибка парсинга вакансии: unsupported operand type(s) for +: 'NoneType' and 'str'
+2025-10-30 22:59:24,985 - parser.hh - WARNING - ⚠️ Ошибка парсинга вакансии: unsupported operand type(s) for +: 'NoneType' and 'str'
+2025-10-30 22:59:24,985 - parser.hh - WARNING - ⚠️ Ошибка парсинга вакансии: unsupported operand type(s) for +: 'NoneType' and 'str'
+2025-10-30 22:59:24,986 - parser.hh - INFO - ✅ Найдено 13 вакансий на HH.ru
+2025-10-30 22:59:25,373 - parser.kwork - INFO - ✅ Найдено 0 проектов на Kwork.ru
+2025-10-30 22:59:25,911 - parser.fl - INFO - ✅ Найдено 0 заказов на FL.ru
+2025-10-30 22:59:25,911 - parsers.vacancy_aggregator - INFO - 📊 Получено 13 вакансий из всех источников
+2025-10-30 22:59:25,911 - parsers.vacancy_aggregator - INFO - ✅ Отсортировано по релевантности (13 результатов)
+2025-10-30 22:59:25,911 - handlers.search - INFO - 📊 Найдено всего: 13 вакансий
+2025-10-30 22:59:25,911 - handlers.search - INFO - 🔍 Начинаю фильтрацию...
+2025-10-30 22:59:25,911 - modules.filters - INFO - 🔍 Начинаю фильтрацию: 13 вакансий
+2025-10-30 22:59:25,911 - utils.smart_filter - INFO - 🎯 Определена специальность: telegram_bot_python (1 совпадений)
+2025-10-30 22:59:25,912 - utils.smart_filter - INFO - ✅ Фильтрация завершена: 11 из 13 вакансий
+2025-10-30 22:59:25,912 - modules.filters - INFO - ✅ Фильтрация завершена: 11 вакансий
+2025-10-30 22:59:25,912 - handlers.search - INFO - ✅ После фильтрации: 11 вакансий
+2025-10-30 22:59:26,093 - modules.database - ERROR - ❌ Ошибка сохранения поиска: table search_history has no column named vacancy_count
+2025-10-30 22:59:26,187 - aiogram.event - INFO - Update id=338105112 is handled. Duration 3020 ms by bot id=8452996400
+2025-10-30 23:04:03,123 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 23:04:03,123 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 23:04:03,124 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-30 23:04:03,129 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-30 23:04:03,596 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-30 23:04:03,597 - aiogram.dispatcher - INFO - Start polling
+2025-10-30 23:04:03,670 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 23:04:17,514 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-30 23:04:18,068 - aiogram.event - INFO - Update id=338105113 is handled. Duration 561 ms by bot id=8452996400
+2025-10-30 23:04:22,806 - handlers.settings - INFO - 📊 История для пользователя 746817432
+2025-10-30 23:04:22,963 - aiogram.event - INFO - Update id=338105114 is handled. Duration 160 ms by bot id=8452996400
+2025-10-30 23:04:25,859 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-30 23:04:26,060 - aiogram.event - INFO - Update id=338105115 is handled. Duration 200 ms by bot id=8452996400
+2025-10-30 23:04:27,396 - handlers.settings - INFO - ⚙️ Пользователь 746817432 открыл настройки
+2025-10-30 23:04:27,496 - aiogram.event - INFO - Update id=338105116 is handled. Duration 103 ms by bot id=8452996400
+2025-10-30 23:04:30,388 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-30 23:04:30,595 - aiogram.event - INFO - Update id=338105117 is handled. Duration 213 ms by bot id=8452996400
+2025-10-30 23:04:31,877 - handlers.settings - INFO - ℹ️ Справка для пользователя 746817432
+2025-10-30 23:04:31,996 - aiogram.event - INFO - Update id=338105118 is handled. Duration 120 ms by bot id=8452996400
+2025-10-30 23:04:35,657 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-30 23:04:35,887 - aiogram.event - INFO - Update id=338105119 is handled. Duration 230 ms by bot id=8452996400
+2025-10-30 23:04:37,140 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-30 23:04:37,141 - handlers.search - INFO - ✅ Состояние установлено: waiting_for_description
+2025-10-30 23:04:37,398 - aiogram.event - INFO - Update id=338105120 is handled. Duration 261 ms by bot id=8452996400
+2025-10-30 23:04:43,442 - handlers.search - INFO - 📝 === ВОШЛИ В process_description ===
+2025-10-30 23:04:43,442 - handlers.search - INFO - 📝 Пользователь: 746817432
+2025-10-30 23:04:43,442 - handlers.search - INFO - 📝 Текст: Я разрабатываю Telegram боты на Python, опыт 2 года, хочу работать удаленно, проектная деятельность,
+2025-10-30 23:04:43,560 - handlers.search - INFO - 🤖 Начинаю парсинг...
+2025-10-30 23:04:43,560 - modules.llm_processor - INFO - 📝 Парсинг текста: Я разрабатываю Telegram боты на Python, опыт 2 года, хочу работать удаленно, проектная деятельность,...
+2025-10-30 23:04:44,127 - modules.llm_processor - ERROR - ❌ Ошибка YandexGPT: ❌ Неверный API ключ или токен. Переходу на fallback.
+2025-10-30 23:04:44,127 - modules.llm_processor - INFO - 🔄 Fallback парсер: простое извлечение ключевых слов
+2025-10-30 23:04:44,128 - modules.llm_processor - INFO - ✅ Main keyword: Разрабатываю Telegram
+2025-10-30 23:04:44,128 - modules.llm_processor - INFO - ✅ Fallback парсинг завершен: {'main_keyword': 'Разрабатываю Telegram', 'search_query': 'Разрабатываю Telegram', 'skills': ['Telegram Bot', 'Python'], 'level': 'Не указан', 'experience': '2', 'location': 'Удаленно', 'remote': 'Да', 'budget_min': 2000, 'budget_max': 4000, 'job_type': 'Проектная', 'currency': 'RUB', 'work_schedule': 'Полный день', 'parsed_at': '2025-10-30T23:04:44.128778'}
+2025-10-30 23:04:44,128 - handlers.search - INFO - ✅ Профиль распарсен: Разрабатываю Telegram
+2025-10-30 23:04:44,133 - handlers.search - INFO - 🌐 Начинаю поиск вакансий...
+2025-10-30 23:04:44,133 - parsers.vacancy_aggregator - INFO - 🌐 Начинаю поиск по всем источникам: 'Разрабатываю Telegram'
+2025-10-30 23:04:44,134 - parser.hh - INFO - 🔍 Ищу на HH.ru: 'Разрабатываю Telegram'
+2025-10-30 23:04:44,135 - parser.kwork - INFO - 🔍 Ищу на Kwork.ru: 'Разрабатываю Telegram'
+2025-10-30 23:04:44,136 - parser.fl - INFO - 🔍 Ищу на FL.ru: 'Разрабатываю Telegram'
+2025-10-30 23:04:44,814 - parser.hh - INFO - ✅ Найдено 50 вакансий на HH.ru
+2025-10-30 23:04:44,936 - parser.kwork - INFO - ✅ Найдено 0 проектов на Kwork.ru
+2025-10-30 23:04:45,295 - parser.fl - INFO - ✅ Найдено 0 заказов на FL.ru
+2025-10-30 23:04:45,295 - parsers.vacancy_aggregator - INFO - 📊 Получено 50 вакансий из всех источников
+2025-10-30 23:04:45,295 - parsers.vacancy_aggregator - INFO - ✅ Отсортировано по релевантности (49 результатов)
+2025-10-30 23:04:45,295 - handlers.search - INFO - 📊 Найдено всего: 49 вакансий
+2025-10-30 23:04:45,295 - handlers.search - INFO - 🔍 Начинаю фильтрацию...
+2025-10-30 23:04:45,295 - modules.filters - INFO - 🔍 Начинаю фильтрацию: 49 вакансий
+2025-10-30 23:04:45,296 - utils.smart_filter - INFO - 🎯 Определена специальность: telegram_bot_python (1 совпадений)
+2025-10-30 23:04:45,296 - utils.smart_filter - INFO - ✅ Фильтрация завершена: 38 из 49 вакансий
+2025-10-30 23:04:45,296 - modules.filters - INFO - ✅ Фильтрация завершена: 38 вакансий
+2025-10-30 23:04:45,296 - handlers.search - INFO - ✅ После фильтрации: 38 вакансий
+2025-10-30 23:04:45,602 - aiogram.event - INFO - Update id=338105121 is handled. Duration 2161 ms by bot id=8452996400
+2025-10-30 23:05:53,195 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2025-10-30 23:05:53,196 - aiogram.dispatcher - INFO - Polling stopped for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 23:05:53,196 - aiogram.dispatcher - INFO - Polling stopped
+2025-10-30 23:05:53,447 - __main__ - INFO - 👋 Бот остановлен
+2025-10-30 23:27:33,297 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован
+2025-10-30 23:27:33,300 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 23:27:33,300 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 23:27:33,301 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-30 23:27:33,307 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-30 23:27:33,529 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-30 23:27:33,530 - aiogram.dispatcher - INFO - Start polling
+2025-10-30 23:27:33,593 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 23:27:51,396 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-30 23:27:51,808 - aiogram.event - INFO - Update id=338105122 is handled. Duration 413 ms by bot id=8452996400
+2025-10-30 23:27:54,163 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-30 23:27:54,164 - handlers.search - INFO - ✅ Состояние установлено: waiting_for_description
+2025-10-30 23:27:54,385 - aiogram.event - INFO - Update id=338105123 is handled. Duration 224 ms by bot id=8452996400
+2025-10-30 23:27:59,930 - handlers.search - INFO - 📝 === ВОШЛИ В process_description ===
+2025-10-30 23:27:59,930 - handlers.search - INFO - 📝 Пользователь: 746817432
+2025-10-30 23:27:59,930 - handlers.search - INFO - 📝 Текст: Я разрабатываю Telegram боты на Python, опыт 2 года, хочу работать удаленно, проектная деятельность,
+2025-10-30 23:28:00,171 - handlers.search - INFO - 🤖 Начинаю парсинг...
+2025-10-30 23:28:00,171 - modules.llm_processor - INFO - 📝 Парсинг: Я разрабатываю Telegram боты на Python, опыт 2 года, хочу работать удаленно, проектная деятельность,...
+2025-10-30 23:28:00,444 - modules.llm_processor - ERROR - ❌ 401 Unauthorized: {"error":{"grpcCode":16,"httpCode":401,"message":"Unknown api key 'ajen****q6d9 (429378AB)'","httpStatus":"Unauthorized","details":[]}}
+2025-10-30 23:28:00,445 - modules.llm_processor - ERROR - ❌ YandexGPT ошибка: Неверный API Key. Проверьте YANDEX_API_KEY в .env. Fallback...
+2025-10-30 23:28:00,445 - modules.llm_processor - INFO - 🔄 Fallback парсер
+2025-10-30 23:28:00,447 - handlers.search - INFO - ✅ Профиль распарсен: разрабатываю Telegram боты
+2025-10-30 23:28:00,450 - handlers.search - INFO - 🌐 Начинаю поиск вакансий...
+2025-10-30 23:28:00,452 - parsers.vacancy_aggregator - INFO - 🌐 Начинаю поиск по всем источникам: 'разрабатываю Telegram боты'
+2025-10-30 23:28:00,452 - parser.hh - INFO - 🔍 Ищу на HH.ru: 'разрабатываю Telegram боты'
+2025-10-30 23:28:00,453 - parser.kwork - INFO - 🔍 Ищу на Kwork.ru: 'разрабатываю Telegram боты'
+2025-10-30 23:28:00,454 - parser.fl - INFO - 🔍 Ищу на FL.ru: 'разрабатываю Telegram боты'
+2025-10-30 23:28:00,806 - parser.hh - INFO - ✅ Найдено 14 вакансий на HH.ru
+2025-10-30 23:28:00,964 - parser.kwork - INFO - ✅ Найдено 0 проектов на Kwork.ru
+2025-10-30 23:28:01,404 - parser.fl - INFO - ✅ Найдено 0 заказов на FL.ru
+2025-10-30 23:28:01,405 - parsers.vacancy_aggregator - INFO - 📊 Получено 14 вакансий из всех источников
+2025-10-30 23:28:01,405 - parsers.vacancy_aggregator - INFO - ✅ Отсортировано по релевантности (14 результатов)
+2025-10-30 23:28:01,405 - handlers.search - INFO - 📊 Найдено всего: 14 вакансий
+2025-10-30 23:28:01,405 - handlers.search - INFO - 🔍 Начинаю фильтрацию...
+2025-10-30 23:28:01,405 - modules.filters - INFO - 🔍 Начинаю фильтрацию: 14 вакансий
+2025-10-30 23:28:01,405 - utils.smart_filter - INFO - 🎯 Определена специальность: telegram_bot_python (2 совпадений)
+2025-10-30 23:28:01,405 - utils.smart_filter - INFO - ✅ Фильтрация завершена: 13 из 14 вакансий
+2025-10-30 23:28:01,405 - modules.filters - INFO - ✅ Фильтрация завершена: 13 вакансий
+2025-10-30 23:28:01,405 - handlers.search - INFO - ✅ После фильтрации: 13 вакансий
+2025-10-30 23:28:01,869 - aiogram.event - INFO - Update id=338105124 is handled. Duration 1939 ms by bot id=8452996400
+2025-10-30 23:42:01,733 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован
+2025-10-30 23:42:01,736 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 23:42:01,736 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 23:42:01,737 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-30 23:42:01,749 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-30 23:42:02,005 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-30 23:42:02,006 - aiogram.dispatcher - INFO - Start polling
+2025-10-30 23:42:02,077 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 23:42:33,288 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован
+2025-10-30 23:42:33,291 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 23:42:33,292 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 23:42:33,292 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-30 23:42:33,298 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-30 23:42:33,533 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-30 23:42:33,533 - aiogram.dispatcher - INFO - Start polling
+2025-10-30 23:42:33,633 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 23:42:47,979 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-30 23:42:48,388 - aiogram.event - INFO - Update id=338105125 is handled. Duration 409 ms by bot id=8452996400
+2025-10-30 23:42:49,993 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-30 23:42:49,994 - handlers.search - INFO - ✅ Состояние установлено: waiting_for_description
+2025-10-30 23:42:50,337 - aiogram.event - INFO - Update id=338105126 is handled. Duration 346 ms by bot id=8452996400
+2025-10-30 23:42:54,650 - handlers.search - INFO - 📝 === ВОШЛИ В process_description ===
+2025-10-30 23:42:54,650 - handlers.search - INFO - 📝 Пользователь: 746817432
+2025-10-30 23:42:54,650 - handlers.search - INFO - 📝 Текст: Я разрабатываю Telegram боты на Python, опыт 2 года, хочу работать удаленно, проектная деятельность,
+2025-10-30 23:42:54,760 - handlers.search - INFO - 🤖 Начинаю парсинг...
+2025-10-30 23:42:54,760 - modules.llm_processor - INFO - 📝 Парсинг: Я разрабатываю Telegram боты на Python, опыт 2 года, хочу работать удаленно, проектная деятельность,...
+2025-10-30 23:42:57,690 - handlers.search - INFO - ✅ Профиль распарсен: разработчик Telegram ботов
+2025-10-30 23:42:57,698 - handlers.search - INFO - 🌐 Начинаю поиск вакансий...
+2025-10-30 23:42:57,698 - parsers.vacancy_aggregator - INFO - 🌐 Начинаю поиск по всем источникам: 'разработчик Telegram ботов'
+2025-10-30 23:42:57,698 - parser.hh - INFO - 🔍 Ищу на HH.ru: 'разработка Telegram ботов на Python'
+2025-10-30 23:42:57,707 - parser.kwork - INFO - 🔍 Ищу на Kwork.ru: 'разработка Telegram ботов на Python'
+2025-10-30 23:42:57,708 - parser.fl - INFO - 🔍 Ищу на FL.ru: 'разработка Telegram ботов на Python'
+2025-10-30 23:42:57,926 - parser.hh - INFO - ✅ Найдено 22 вакансий на HH.ru
+2025-10-30 23:42:58,092 - parser.kwork - INFO - ✅ Найдено 0 проектов на Kwork.ru
+2025-10-30 23:42:58,439 - parser.fl - INFO - ✅ Найдено 0 заказов на FL.ru
+2025-10-30 23:42:58,439 - parsers.vacancy_aggregator - INFO - 📊 Получено 22 вакансий из всех источников
+2025-10-30 23:42:58,440 - parsers.vacancy_aggregator - INFO - ✅ Отсортировано по релевантности (21 результатов)
+2025-10-30 23:42:58,440 - handlers.search - INFO - 📊 Найдено всего: 21 вакансий
+2025-10-30 23:42:58,440 - handlers.search - INFO - 🔍 Начинаю фильтрацию...
+2025-10-30 23:42:58,440 - modules.filters - INFO - 🔍 Начинаю фильтрацию: 21 вакансий
+2025-10-30 23:42:58,440 - utils.smart_filter - INFO - 🎯 Определена специальность: telegram_bot_python (2 совпадений)
+2025-10-30 23:42:58,440 - utils.smart_filter - INFO - ✅ Фильтрация завершена: 21 из 21 вакансий
+2025-10-30 23:42:58,440 - modules.filters - INFO - ✅ Фильтрация завершена: 21 вакансий
+2025-10-30 23:42:58,440 - handlers.search - INFO - ✅ После фильтрации: 21 вакансий
+2025-10-30 23:42:58,685 - aiogram.event - INFO - Update id=338105127 is handled. Duration 4035 ms by bot id=8452996400
+2025-10-30 23:44:53,683 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован
+2025-10-30 23:44:53,683 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 23:44:53,684 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 23:44:53,684 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-30 23:44:53,691 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-30 23:44:53,925 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-30 23:44:53,925 - aiogram.dispatcher - INFO - Start polling
+2025-10-30 23:44:53,989 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 23:44:54,053 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 23:44:54,054 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8452996400)
+2025-10-30 23:44:56,449 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8452996400)
+2025-10-30 23:44:56,696 - aiogram.event - INFO - Update id=338105128 is handled. Duration 245 ms by bot id=8452996400
+2025-10-30 23:44:58,160 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 23:44:58,160 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8452996400)
+2025-10-30 23:44:58,997 - handlers.settings - INFO - ⚙️ Пользователь 746817432 открыл настройки
+2025-10-30 23:44:59,093 - aiogram.event - INFO - Update id=338105129 is handled. Duration 97 ms by bot id=8452996400
+2025-10-30 23:44:59,239 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 23:44:59,241 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8452996400)
+2025-10-30 23:45:03,340 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 23:45:03,341 - aiogram.dispatcher - WARNING - Sleep for 1.339657 seconds and try again... (tryings = 1, bot id = 8452996400)
+2025-10-30 23:45:04,760 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-30 23:45:04,760 - aiogram.dispatcher - WARNING - Sleep for 1.326265 seconds and try again... (tryings = 1, bot id = 8452996400)
+2025-10-30 23:45:07,666 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2025-10-30 23:45:07,666 - aiogram.dispatcher - INFO - Polling stopped for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 23:45:07,666 - aiogram.dispatcher - INFO - Polling stopped
+2025-10-30 23:45:07,917 - __main__ - INFO - 👋 Бот остановлен
+2025-10-30 23:45:21,303 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован
+2025-10-30 23:45:21,304 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 23:45:21,305 - modules.database - INFO - ✅ База данных инициализирована
+2025-10-30 23:45:21,306 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-30 23:45:21,313 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-30 23:45:21,561 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-30 23:45:21,561 - aiogram.dispatcher - INFO - Start polling
+2025-10-30 23:45:21,626 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-30 23:45:28,719 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-30 23:45:29,216 - aiogram.event - INFO - Update id=338105130 is handled. Duration 496 ms by bot id=8452996400
+2025-10-30 23:45:33,247 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-30 23:45:33,247 - handlers.search - INFO - ✅ Состояние установлено: waiting_for_description
+2025-10-30 23:45:33,570 - aiogram.event - INFO - Update id=338105131 is handled. Duration 329 ms by bot id=8452996400
+2025-10-30 23:45:35,773 - handlers.search - INFO - 📝 === ВОШЛИ В process_description ===
+2025-10-30 23:45:35,774 - handlers.search - INFO - 📝 Пользователь: 746817432
+2025-10-30 23:45:35,774 - handlers.search - INFO - 📝 Текст: Я разработчик Telegram ботов на Python с опытом 2 года, работаю с aiogram, C++ для системного програ
+2025-10-30 23:45:35,881 - handlers.search - INFO - 🤖 Начинаю парсинг...
+2025-10-30 23:45:35,881 - modules.llm_processor - INFO - 📝 Парсинг: Я разработчик Telegram ботов на Python с опытом 2 года, работаю с aiogram, C++ для системного програ...
+2025-10-30 23:45:38,770 - handlers.search - INFO - ✅ Профиль распарсен: разработчик ботов
+2025-10-30 23:45:38,795 - handlers.search - INFO - 🌐 Начинаю поиск вакансий...
+2025-10-30 23:45:38,795 - parsers.vacancy_aggregator - INFO - 🌐 Начинаю поиск по всем источникам: 'разработчик ботов'
+2025-10-30 23:45:38,795 - parser.hh - INFO - 🔍 Ищу на HH.ru: 'разработка ботов и игр на Python, C++, Java'
+2025-10-30 23:45:38,796 - parser.kwork - INFO - 🔍 Ищу на Kwork.ru: 'разработка ботов и игр на Python, C++, Java'
+2025-10-30 23:45:38,797 - parser.fl - INFO - 🔍 Ищу на FL.ru: 'разработка ботов и игр на Python, C++, Java'
+2025-10-30 23:45:39,030 - parser.hh - INFO - ✅ Найдено 0 вакансий на HH.ru
+2025-10-30 23:45:39,153 - parser.kwork - INFO - ✅ Найдено 0 проектов на Kwork.ru
+2025-10-30 23:45:39,506 - parser.fl - INFO - ✅ Найдено 0 заказов на FL.ru
+2025-10-30 23:45:39,506 - parsers.vacancy_aggregator - INFO - 📊 Получено 0 вакансий из всех источников
+2025-10-30 23:45:39,506 - parsers.vacancy_aggregator - INFO - ✅ Отсортировано по релевантности (0 результатов)
+2025-10-30 23:45:39,506 - handlers.search - INFO - 📊 Найдено всего: 0 вакансий
+2025-10-30 23:45:39,696 - aiogram.event - INFO - Update id=338105132 is handled. Duration 3922 ms by bot id=8452996400
+2025-10-30 23:54:58,926 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-30 23:54:58,926 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-30 23:54:58,983 - modules.database - INFO - 🔒 БД закрыта
+2025-10-30 23:57:34,391 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-30 23:57:34,391 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-30 23:57:34,446 - modules.database - INFO - 🔒 БД закрыта
+2025-10-30 23:59:26,740 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-30 23:59:26,740 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-30 23:59:26,907 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-30 23:59:26,907 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-30 23:59:26,907 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован
+2025-10-30 23:59:27,047 - modules.database - INFO - 🔒 БД закрыта
+2025-10-30 23:59:27,132 - modules.database - INFO - 🔒 БД закрыта
+2025-10-31 00:00:56,518 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:00:56,518 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:00:56,610 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:00:56,610 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:00:56,610 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован
+2025-10-31 00:00:56,696 - modules.database - INFO - 🔒 БД закрыта
+2025-10-31 00:00:56,734 - modules.database - INFO - 🔒 БД закрыта
+2025-10-31 00:04:50,306 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:04:50,306 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:04:50,415 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:04:50,415 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:04:50,415 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован
+2025-10-31 00:04:50,550 - modules.database - INFO - 🔒 БД закрыта
+2025-10-31 00:04:50,550 - modules.database - INFO - 🔒 БД закрыта
+2025-10-31 00:11:26,035 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:11:26,035 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:11:26,128 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:11:26,128 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:11:26,128 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован
+2025-10-31 00:11:26,128 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 00:11:26,301 - modules.database - INFO - 🔒 БД закрыта
+2025-10-31 00:11:26,301 - modules.database - INFO - 🔒 БД закрыта
+2025-10-31 00:14:34,331 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:14:34,331 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:14:34,431 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:14:34,432 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:14:34,432 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован
+2025-10-31 00:14:34,432 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 00:14:34,485 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 00:14:34,493 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 00:14:34,762 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 00:14:34,762 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 00:14:34,832 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 00:14:47,311 - aiogram.event - INFO - Update id=338105133 is not handled. Duration 1 ms by bot id=8452996400
+2025-10-31 00:15:03,116 - aiogram.event - INFO - Update id=338105134 is not handled. Duration 1 ms by bot id=8452996400
+2025-10-31 00:16:27,827 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:16:27,827 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:16:27,917 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:16:27,917 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:16:27,917 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован
+2025-10-31 00:16:27,917 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 00:16:27,971 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 00:16:27,977 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 00:16:28,207 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 00:16:28,207 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 00:16:28,268 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 00:16:30,487 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 00:16:30,750 - aiogram.event - INFO - Update id=338105135 is handled. Duration 263 ms by bot id=8452996400
+2025-10-31 00:16:44,360 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-31 00:16:44,465 - aiogram.event - INFO - Update id=338105136 is handled. Duration 105 ms by bot id=8452996400
+2025-10-31 00:17:00,634 - handlers.search - INFO - 📝 Пользователь 746817432: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100к руб....
+2025-10-31 00:17:00,636 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 00:17:01,049 - modules.llm_processor - INFO - 📝 Парсинг: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100к руб....
+2025-10-31 00:17:03,775 - handlers.search - INFO - ✅ Профиль: разработчик Python
+2025-10-31 00:17:03,788 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 00:17:03,789 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:17:03,789 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:17:03,789 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:17:04,703 - parsers.hh - INFO - ✅ HH.ru: 0 вакансий
+2025-10-31 00:17:04,704 - modules.filters - INFO - 🔧 Фильтр: 0 из 0
+2025-10-31 00:17:04,704 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 0 из 0
+2025-10-31 00:17:04,704 - parsers.vacancy_aggregator - INFO - 📊 Итого: 0 вакансий
+2025-10-31 00:17:04,704 - handlers.search - ERROR - ❌ Ошибка: type object 'Config' has no attribute 'MAX_TOTAL_RESULTS'
+2025-10-31 00:17:04,817 - aiogram.event - INFO - Update id=338105137 is handled. Duration 4183 ms by bot id=8452996400
+2025-10-31 00:19:02,627 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:19:02,627 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:19:02,715 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:19:02,715 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:19:02,769 - modules.database - INFO - 🔒 БД закрыта
+2025-10-31 00:19:02,826 - modules.database - INFO - 🔒 БД закрыта
+2025-10-31 00:20:38,412 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:20:38,412 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:20:38,413 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:20:38,480 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:20:38,480 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:20:38,480 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:20:38,480 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 00:20:38,510 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 00:20:38,516 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 00:20:38,742 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 00:20:38,742 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 00:20:38,812 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 00:20:46,632 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 00:20:46,902 - aiogram.event - INFO - Update id=338105138 is handled. Duration 270 ms by bot id=8452996400
+2025-10-31 00:20:57,191 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-31 00:20:57,311 - aiogram.event - INFO - Update id=338105139 is handled. Duration 121 ms by bot id=8452996400
+2025-10-31 00:21:03,761 - handlers.search - INFO - 📝 Пользователь 746817432: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100к руб....
+2025-10-31 00:21:03,763 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 00:21:03,889 - modules.llm_processor - INFO - 📝 Парсинг: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100к руб....
+2025-10-31 00:21:03,889 - modules.llm_processor - INFO - 🔄 Fallback-парсер: анализ ключевых слов
+2025-10-31 00:21:03,889 - modules.llm_processor - INFO - ✅ Специальность: Python разработчик
+2025-10-31 00:21:03,892 - modules.llm_processor - INFO - ✅ Профиль: Python разработчик (2 лет, Не указан)
+2025-10-31 00:21:03,892 - handlers.search - INFO - ✅ Профиль: Python разработчик
+2025-10-31 00:21:03,894 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 00:21:03,895 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:21:03,895 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:21:03,895 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:21:04,099 - parsers.hh - ERROR - ❌ HH.ru HTTP ошибка: 400 Client Error: Bad Request for url: https://api.hh.ru/vacancies?text=Python+%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA&area=113&per_page=10&page=0&order_by=publication_date&employment=remote
+2025-10-31 00:21:04,101 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 0 вакансий
+2025-10-31 00:21:04,101 - parsers.vacancy_aggregator - INFO - 📊 Получено: 0 вакансий из всех источников
+2025-10-31 00:21:04,101 - parsers.vacancy_aggregator - INFO - 📊 Итого: 0 вакансий
+2025-10-31 00:21:04,102 - handlers.search - INFO - 📊 Найдено: 0 вакансий
+2025-10-31 00:21:04,261 - aiogram.event - INFO - Update id=338105140 is handled. Duration 500 ms by bot id=8452996400
+2025-10-31 00:23:57,469 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:23:57,469 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:23:57,471 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:23:57,538 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:23:57,538 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:23:57,538 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:23:57,539 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 00:23:57,561 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 00:23:57,567 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 00:23:57,783 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 00:23:57,784 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 00:23:57,850 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 00:24:04,113 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 00:24:04,367 - aiogram.event - INFO - Update id=338105141 is handled. Duration 255 ms by bot id=8452996400
+2025-10-31 00:24:09,524 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-31 00:24:09,616 - aiogram.event - INFO - Update id=338105142 is handled. Duration 92 ms by bot id=8452996400
+2025-10-31 00:24:16,111 - handlers.search - INFO - 📝 Пользователь 746817432: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100к руб....
+2025-10-31 00:24:16,119 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 00:24:16,344 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100к руб....
+2025-10-31 00:24:19,000 - modules.llm_processor - INFO - ✅ YandexGPT: разработчик Python (Junior)
+2025-10-31 00:24:19,003 - handlers.search - INFO - ✅ Профиль: разработчик Python
+2025-10-31 00:24:19,018 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 00:24:19,019 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:24:19,019 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:24:19,019 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:24:19,196 - parsers.hh - ERROR - ❌ HH.ru HTTP ошибка: 400 Client Error: Bad Request for url: https://api.hh.ru/vacancies?text=%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA+Python&area=113&per_page=10&page=0&order_by=publication_date&employment=remote
+2025-10-31 00:24:19,196 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 0 вакансий
+2025-10-31 00:24:19,196 - parsers.vacancy_aggregator - INFO - 📊 Получено: 0 вакансий из всех источников
+2025-10-31 00:24:19,196 - parsers.vacancy_aggregator - INFO - 📊 Итого: 0 вакансий
+2025-10-31 00:24:19,196 - handlers.search - INFO - 📊 Найдено: 0 вакансий
+2025-10-31 00:24:19,314 - aiogram.event - INFO - Update id=338105143 is handled. Duration 3204 ms by bot id=8452996400
+2025-10-31 00:26:06,020 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:26:06,020 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:26:06,020 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:26:06,088 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:26:06,088 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:26:06,088 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:26:06,088 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 00:26:06,110 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 00:26:06,115 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 00:26:06,344 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 00:26:06,344 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 00:26:06,411 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 00:26:09,203 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 00:26:09,539 - aiogram.event - INFO - Update id=338105144 is handled. Duration 337 ms by bot id=8452996400
+2025-10-31 00:26:10,942 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-31 00:26:11,029 - aiogram.event - INFO - Update id=338105145 is handled. Duration 87 ms by bot id=8452996400
+2025-10-31 00:26:14,939 - handlers.search - INFO - 📝 Пользователь 746817432: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100к руб....
+2025-10-31 00:26:14,947 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 00:26:15,037 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100к руб....
+2025-10-31 00:26:17,691 - modules.llm_processor - INFO - ✅ YandexGPT: разработчик Python (Junior)
+2025-10-31 00:26:17,692 - handlers.search - INFO - ✅ Профиль: разработчик Python
+2025-10-31 00:26:17,695 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 00:26:17,698 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:26:17,698 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:26:17,698 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:26:17,859 - parsers.hh - ERROR - ❌ HH.ru HTTP: 400 Client Error: Bad Request for url: https://api.hh.ru/vacancies?text=%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA+Python&area=113&per_page=10&page=0&order_by=publication_date
+2025-10-31 00:26:17,860 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 0 вакансий
+2025-10-31 00:26:17,861 - parsers.vacancy_aggregator - INFO - 📊 Получено: 0 вакансий из всех источников
+2025-10-31 00:26:17,861 - parsers.vacancy_aggregator - INFO - 📊 Итого: 0 вакансий
+2025-10-31 00:26:17,861 - handlers.search - INFO - 📊 Найдено: 0 вакансий
+2025-10-31 00:26:17,976 - aiogram.event - INFO - Update id=338105146 is handled. Duration 3037 ms by bot id=8452996400
+2025-10-31 00:28:37,755 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:28:37,755 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:28:37,755 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:28:37,825 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:28:37,825 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:28:37,825 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:28:37,826 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 00:28:37,847 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 00:28:37,853 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 00:28:38,052 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 00:28:38,052 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 00:28:38,112 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 00:28:42,939 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 00:28:43,180 - aiogram.event - INFO - Update id=338105147 is handled. Duration 242 ms by bot id=8452996400
+2025-10-31 00:28:44,556 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-31 00:28:44,641 - aiogram.event - INFO - Update id=338105148 is handled. Duration 85 ms by bot id=8452996400
+2025-10-31 00:28:52,222 - handlers.search - INFO - 📝 Пользователь 746817432: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100к руб....
+2025-10-31 00:28:52,229 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 00:28:52,318 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100к руб....
+2025-10-31 00:28:55,124 - modules.llm_processor - INFO - ✅ YandexGPT: разработчик Python (Junior)
+2025-10-31 00:28:55,128 - handlers.search - INFO - ✅ Профиль: разработчик Python
+2025-10-31 00:28:55,132 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 00:28:55,133 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:28:55,133 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:28:55,133 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:28:55,475 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:28:55,475 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:28:55,475 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 00:28:55,475 - modules.filters - INFO - 🔧 Фильтр: 0 из 10
+2025-10-31 00:28:55,475 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 0 из 10
+2025-10-31 00:28:55,475 - parsers.vacancy_aggregator - INFO - 📊 Итого: 0 вакансий
+2025-10-31 00:28:55,475 - handlers.search - INFO - 📊 Найдено: 0 вакансий
+2025-10-31 00:28:55,561 - aiogram.event - INFO - Update id=338105149 is handled. Duration 3340 ms by bot id=8452996400
+2025-10-31 00:30:02,277 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:30:02,277 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:30:02,277 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:30:02,362 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:30:02,362 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:30:02,362 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:30:02,362 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 00:30:02,389 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 00:30:02,395 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 00:30:06,957 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 00:30:06,957 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 00:30:07,032 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 00:30:07,102 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-31 00:30:07,103 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8452996400)
+2025-10-31 00:30:08,853 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8452996400)
+2025-10-31 00:30:08,856 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 00:30:09,103 - aiogram.event - INFO - Update id=338105150 is handled. Duration 248 ms by bot id=8452996400
+2025-10-31 00:30:10,586 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-31 00:30:10,804 - aiogram.event - INFO - Update id=338105151 is handled. Duration 218 ms by bot id=8452996400
+2025-10-31 00:30:11,201 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-31 00:30:11,201 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8452996400)
+2025-10-31 00:30:12,275 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-31 00:30:12,276 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8452996400)
+2025-10-31 00:30:16,348 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-31 00:30:16,348 - aiogram.dispatcher - WARNING - Sleep for 1.265479 seconds and try again... (tryings = 1, bot id = 8452996400)
+2025-10-31 00:30:16,386 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8452996400)
+2025-10-31 00:30:16,388 - handlers.search - INFO - 📝 Пользователь 746817432: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100к руб....
+2025-10-31 00:30:16,390 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 00:30:16,488 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100к руб....
+2025-10-31 00:30:17,688 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-31 00:30:17,689 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8452996400)
+2025-10-31 00:30:19,145 - modules.llm_processor - INFO - ✅ YandexGPT: разработчик Python (Junior)
+2025-10-31 00:30:19,147 - handlers.search - INFO - ✅ Профиль: разработчик Python
+2025-10-31 00:30:19,158 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 00:30:19,159 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:30:19,159 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:30:19,159 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:30:19,546 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:30:19,547 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:30:19,547 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 00:30:19,547 - modules.filters - INFO - 🔧 Фильтр: 0 из 10
+2025-10-31 00:30:19,547 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 0 из 10
+2025-10-31 00:30:19,547 - parsers.vacancy_aggregator - INFO - 📊 Итого: 0 вакансий
+2025-10-31 00:30:19,547 - handlers.search - INFO - 📊 Найдено: 0 вакансий
+2025-10-31 00:30:19,638 - aiogram.event - INFO - Update id=338105152 is handled. Duration 3250 ms by bot id=8452996400
+2025-10-31 00:30:21,814 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-31 00:30:21,815 - aiogram.dispatcher - WARNING - Sleep for 1.551367 seconds and try again... (tryings = 2, bot id = 8452996400)
+2025-10-31 00:30:23,207 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8452996400)
+2025-10-31 00:30:23,209 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-31 00:30:23,296 - aiogram.event - INFO - Update id=338105153 is handled. Duration 87 ms by bot id=8452996400
+2025-10-31 00:30:23,435 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-31 00:30:23,436 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8452996400)
+2025-10-31 00:30:27,509 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-31 00:30:27,510 - aiogram.dispatcher - WARNING - Sleep for 2.047806 seconds and try again... (tryings = 3, bot id = 8452996400)
+2025-10-31 00:30:29,629 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-31 00:30:29,630 - aiogram.dispatcher - WARNING - Sleep for 1.380757 seconds and try again... (tryings = 1, bot id = 8452996400)
+2025-10-31 00:30:31,133 - aiogram.dispatcher - INFO - Connection established (tryings = 2, bot id = 8452996400)
+2025-10-31 00:30:31,136 - handlers.search - INFO - 📝 Пользователь 746817432: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100.000 руб....
+2025-10-31 00:30:31,140 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 00:30:31,262 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100.000 руб....
+2025-10-31 00:30:33,979 - modules.llm_processor - INFO - ✅ YandexGPT: разработчик Python (Junior)
+2025-10-31 00:30:33,980 - handlers.search - INFO - ✅ Профиль: разработчик Python
+2025-10-31 00:30:33,990 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 00:30:33,995 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:30:33,995 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:30:33,995 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:30:34,083 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-31 00:30:34,084 - aiogram.dispatcher - WARNING - Sleep for 2.619771 seconds and try again... (tryings = 4, bot id = 8452996400)
+2025-10-31 00:30:34,257 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:30:34,260 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:30:34,260 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 00:30:34,261 - modules.filters - INFO - 🔧 Фильтр: 0 из 10
+2025-10-31 00:30:34,262 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 0 из 10
+2025-10-31 00:30:34,262 - parsers.vacancy_aggregator - INFO - 📊 Итого: 0 вакансий
+2025-10-31 00:30:34,262 - handlers.search - INFO - 📊 Найдено: 0 вакансий
+2025-10-31 00:30:34,496 - aiogram.event - INFO - Update id=338105154 is handled. Duration 3361 ms by bot id=8452996400
+2025-10-31 00:30:36,779 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-31 00:30:36,780 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8452996400)
+2025-10-31 00:30:40,972 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-31 00:30:40,973 - aiogram.dispatcher - WARNING - Sleep for 3.329086 seconds and try again... (tryings = 5, bot id = 8452996400)
+2025-10-31 00:30:44,386 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-31 00:30:44,386 - aiogram.dispatcher - WARNING - Sleep for 1.332811 seconds and try again... (tryings = 1, bot id = 8452996400)
+2025-10-31 00:30:48,789 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-31 00:30:48,790 - aiogram.dispatcher - WARNING - Sleep for 4.266034 seconds and try again... (tryings = 6, bot id = 8452996400)
+2025-10-31 00:30:53,125 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-31 00:30:53,126 - aiogram.dispatcher - WARNING - Sleep for 1.944669 seconds and try again... (tryings = 2, bot id = 8452996400)
+2025-10-31 00:30:58,136 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-31 00:30:58,137 - aiogram.dispatcher - WARNING - Sleep for 4.899950 seconds and try again... (tryings = 7, bot id = 8452996400)
+2025-10-31 00:31:01,178 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2025-10-31 00:31:01,179 - aiogram.dispatcher - INFO - Polling stopped for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 00:31:01,179 - aiogram.dispatcher - INFO - Polling stopped
+2025-10-31 00:31:01,431 - __main__ - INFO - 👋 Бот остановлен
+2025-10-31 00:31:01,602 - modules.database - INFO - 🔒 БД закрыта
+2025-10-31 00:31:01,603 - modules.database - INFO - 🔒 БД закрыта
+2025-10-31 00:31:05,226 - aiogram.dispatcher - INFO - Connection established (tryings = 3, bot id = 8452996400)
+2025-10-31 00:31:16,585 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:31:16,586 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:31:16,586 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:31:16,679 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:31:16,679 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:31:16,679 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:31:16,679 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 00:31:16,707 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 00:31:16,713 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 00:31:16,918 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 00:31:16,918 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 00:31:16,999 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 00:31:21,583 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-31 00:31:21,817 - aiogram.event - INFO - Update id=338105155 is handled. Duration 234 ms by bot id=8452996400
+2025-10-31 00:31:28,242 - handlers.search - INFO - 📝 Пользователь 746817432: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100.000 руб....
+2025-10-31 00:31:28,257 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 00:31:28,380 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100.000 руб....
+2025-10-31 00:31:30,928 - modules.llm_processor - INFO - ✅ YandexGPT: разработчик Python (Junior)
+2025-10-31 00:31:30,930 - handlers.search - INFO - ✅ Профиль: разработчик Python
+2025-10-31 00:31:30,946 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 00:31:30,948 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:31:30,949 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:31:30,949 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:31:31,296 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:31:31,298 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:31:31,298 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 00:31:31,298 - modules.filters - INFO - 🔧 Фильтр: 10 из 10 (БЕЗ отсеивания)
+2025-10-31 00:31:31,298 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 10 из 10
+2025-10-31 00:31:31,298 - parsers.vacancy_aggregator - INFO - 📊 Итого: 10 вакансий
+2025-10-31 00:31:31,298 - handlers.search - INFO - 📊 Найдено: 10 вакансий
+2025-10-31 00:31:31,303 - modules.database - INFO - 💾 Результаты поиска сохранены для user_id: 746817432 (10 вакансий)
+2025-10-31 00:31:31,321 - modules.file_generator - INFO - ✅ Excel сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_003131.xlsx
+2025-10-31 00:31:31,362 - modules.file_generator - INFO - ✅ Word сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_003131.docx
+2025-10-31 00:31:31,516 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:31:31,516 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:31:31,520 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:31:31,787 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:31:31,788 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:31:31,788 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 00:31:31,788 - modules.filters - INFO - 🔧 Фильтр: 10 из 10 (БЕЗ отсеивания)
+2025-10-31 00:31:31,788 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 10 из 10
+2025-10-31 00:31:31,788 - parsers.vacancy_aggregator - INFO - 📊 Итого: 10 вакансий
+2025-10-31 00:31:31,791 - handlers.search - ERROR - ❌ Ошибка: 2 validation errors for SendDocument
+document.str
+  Input should be a valid string [type=string_type, input_value=<_io.BufferedReader name=...s_20251031_003131.xlsx'>, input_type=BufferedReader]
+    For further information visit https://errors.pydantic.dev/2.5/v/string_type
+document.is-instance[InputFile]
+  Input should be an instance of InputFile [type=is_instance_of, input_value=<_io.BufferedReader name=...s_20251031_003131.xlsx'>, input_type=BufferedReader]
+    For further information visit https://errors.pydantic.dev/2.5/v/is_instance_of
+2025-10-31 00:31:31,908 - aiogram.event - INFO - Update id=338105156 is handled. Duration 3666 ms by bot id=8452996400
+2025-10-31 00:33:23,050 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:33:23,050 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:33:23,050 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:33:23,117 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:33:23,118 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:33:23,118 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:33:23,118 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 00:33:23,138 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 00:33:23,143 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 00:33:23,403 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 00:33:23,404 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 00:33:23,484 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 00:33:27,715 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-31 00:33:27,980 - aiogram.event - INFO - Update id=338105157 is handled. Duration 265 ms by bot id=8452996400
+2025-10-31 00:33:32,132 - handlers.search - INFO - 📝 Пользователь 746817432: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100.000 руб....
+2025-10-31 00:33:32,134 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 00:33:32,223 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я разработчик Python, 2 года опыта, ищу удаленную работу от 100.000 руб....
+2025-10-31 00:33:34,730 - modules.llm_processor - INFO - ✅ YandexGPT: разработчик Python (Junior)
+2025-10-31 00:33:34,738 - handlers.search - INFO - ✅ Профиль: разработчик Python
+2025-10-31 00:33:34,757 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 00:33:34,758 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:33:34,758 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:33:34,758 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:33:35,062 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:33:35,063 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:33:35,064 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 00:33:35,064 - modules.filters - INFO - 🔧 Фильтр: 10 из 10 (БЕЗ отсеивания)
+2025-10-31 00:33:35,064 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 10 из 10
+2025-10-31 00:33:35,064 - parsers.vacancy_aggregator - INFO - 📊 Итого: 10 вакансий
+2025-10-31 00:33:35,064 - handlers.search - INFO - 📊 Найдено: 10 вакансий
+2025-10-31 00:33:35,072 - modules.database - INFO - 💾 Результаты поиска сохранены для user_id: 746817432 (10 вакансий)
+2025-10-31 00:33:35,083 - modules.file_generator - INFO - ✅ Excel сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_003335.xlsx
+2025-10-31 00:33:35,126 - modules.file_generator - INFO - ✅ Word сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_003335.docx
+2025-10-31 00:33:35,236 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:33:35,237 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:33:35,237 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:33:35,538 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:33:35,538 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:33:35,539 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 00:33:35,539 - modules.filters - INFO - 🔧 Фильтр: 10 из 10 (БЕЗ отсеивания)
+2025-10-31 00:33:35,539 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 10 из 10
+2025-10-31 00:33:35,541 - parsers.vacancy_aggregator - INFO - 📊 Итого: 10 вакансий
+2025-10-31 00:33:35,858 - aiogram.event - INFO - Update id=338105158 is handled. Duration 3726 ms by bot id=8452996400
+2025-10-31 00:36:47,484 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:36:47,484 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:36:47,484 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:36:47,570 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:36:47,570 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:36:47,570 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:36:47,570 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 00:36:47,599 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 00:36:47,605 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 00:36:47,807 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 00:36:47,808 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 00:36:47,875 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 00:37:11,948 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-31 00:37:12,220 - aiogram.event - INFO - Update id=338105159 is handled. Duration 271 ms by bot id=8452996400
+2025-10-31 00:38:13,136 - handlers.search - INFO - 📝 Пользователь 746817432: Я разработчик чат ботов, пишу на python, 1 год опыта, ищу удаленную работу, зарплата 100.000...
+2025-10-31 00:38:13,138 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 00:38:13,368 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я разработчик чат ботов, пишу на python, 1 год опыта, ищу удаленную работу, зарп...
+2025-10-31 00:38:16,333 - modules.llm_processor - INFO - ✅ YandexGPT: разработчик чат-ботов (Junior)
+2025-10-31 00:38:16,335 - handlers.search - INFO - ✅ Профиль: разработчик чат-ботов
+2025-10-31 00:38:16,339 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 00:38:16,342 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:38:16,342 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:38:16,342 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:38:16,596 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:38:16,596 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:38:16,596 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 00:38:16,596 - modules.filters - INFO - 🔧 Фильтр: 10 из 10 (БЕЗ отсеивания)
+2025-10-31 00:38:16,596 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 10 из 10
+2025-10-31 00:38:16,596 - parsers.vacancy_aggregator - INFO - 📊 Итого: 10 вакансий
+2025-10-31 00:38:16,596 - handlers.search - INFO - 📊 Найдено: 10 вакансий
+2025-10-31 00:38:16,598 - modules.database - INFO - 💾 Результаты поиска сохранены для user_id: 746817432 (10 вакансий)
+2025-10-31 00:38:16,605 - modules.file_generator - INFO - ✅ Excel сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_003816.xlsx
+2025-10-31 00:38:16,644 - modules.file_generator - INFO - ✅ Word сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_003816.docx
+2025-10-31 00:38:16,731 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:38:16,731 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:38:16,732 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:38:16,992 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:38:17,000 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:38:17,000 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 00:38:17,000 - modules.filters - INFO - 🔧 Фильтр: 10 из 10 (БЕЗ отсеивания)
+2025-10-31 00:38:17,000 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 10 из 10
+2025-10-31 00:38:17,000 - parsers.vacancy_aggregator - INFO - 📊 Итого: 10 вакансий
+2025-10-31 00:38:17,293 - aiogram.event - INFO - Update id=338105160 is handled. Duration 4159 ms by bot id=8452996400
+2025-10-31 00:49:29,438 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:49:29,438 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:49:29,438 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:49:29,533 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 00:49:29,533 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 00:49:29,533 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 00:49:29,533 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 00:49:29,562 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 00:49:29,568 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 00:49:29,828 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 00:49:29,829 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 00:49:29,904 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 00:49:48,531 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 00:49:48,797 - aiogram.event - INFO - Update id=338105161 is handled. Duration 267 ms by bot id=8452996400
+2025-10-31 00:49:51,693 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-31 00:49:51,772 - aiogram.event - INFO - Update id=338105162 is handled. Duration 80 ms by bot id=8452996400
+2025-10-31 00:49:57,369 - handlers.search - INFO - 📝 Пользователь 746817432: Я разработчик чат ботов, пишу на python, 1 год опыта, ищу удаленную работу, зарплата 100.000...
+2025-10-31 00:49:57,373 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 00:49:57,468 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я разработчик чат ботов, пишу на python, 1 год опыта, ищу удаленную работу, зарп...
+2025-10-31 00:50:00,331 - modules.llm_processor - INFO - ✅ YandexGPT: разработчик чат ботов (Junior)
+2025-10-31 00:50:00,334 - handlers.search - INFO - ✅ Профиль: разработчик чат ботов
+2025-10-31 00:50:00,339 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 00:50:00,341 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:50:00,342 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:50:00,342 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:50:00,653 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:50:00,654 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:50:00,654 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 00:50:00,654 - modules.filters - INFO - 🔧 Фильтр: 6 из 10 (релевантность)
+2025-10-31 00:50:00,654 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 6 из 10
+2025-10-31 00:50:00,654 - parsers.vacancy_aggregator - INFO - 📊 Итого: 6 вакансий
+2025-10-31 00:50:00,654 - handlers.search - INFO - 📊 Найдено: 6 вакансий
+2025-10-31 00:50:00,659 - modules.database - INFO - 💾 Результаты поиска сохранены для user_id: 746817432 (6 вакансий)
+2025-10-31 00:50:00,676 - modules.file_generator - INFO - ✅ Excel сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_005000.xlsx
+2025-10-31 00:50:00,713 - modules.file_generator - INFO - ✅ Word сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_005000.docx
+2025-10-31 00:50:00,895 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:50:00,895 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:50:00,895 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:50:01,140 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:50:01,141 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:50:01,141 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 00:50:01,141 - modules.filters - INFO - 🔧 Фильтр: 6 из 10 (релевантность)
+2025-10-31 00:50:01,141 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 6 из 10
+2025-10-31 00:50:01,141 - parsers.vacancy_aggregator - INFO - 📊 Итого: 6 вакансий
+2025-10-31 00:50:01,434 - aiogram.event - INFO - Update id=338105163 is handled. Duration 4065 ms by bot id=8452996400
+2025-10-31 00:53:40,551 - aiogram.event - INFO - Update id=338105164 is handled. Duration 216 ms by bot id=8452996400
+2025-10-31 00:53:44,763 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-31 00:53:44,853 - aiogram.event - INFO - Update id=338105165 is handled. Duration 89 ms by bot id=8452996400
+2025-10-31 00:53:49,845 - handlers.search - INFO - 📝 Пользователь 746817432: Я senior backend разработчик с 5 годами опыта, специализируюсь на Python, Django, PostgreSQL.
+Ищу по...
+2025-10-31 00:53:49,853 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 00:53:49,955 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я senior backend разработчик с 5 годами опыта, специализируюсь на Python, Django...
+2025-10-31 00:53:52,726 - modules.llm_processor - INFO - ✅ YandexGPT: Senior backend разработчик (Senior)
+2025-10-31 00:53:52,727 - handlers.search - INFO - ✅ Профиль: Senior backend разработчик
+2025-10-31 00:53:52,728 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 00:53:52,728 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:53:52,728 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:53:52,728 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:53:53,035 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:53:53,035 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:53:53,035 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 00:53:53,036 - modules.filters - INFO - 🔧 Фильтр: 9 из 10 (релевантность)
+2025-10-31 00:53:53,036 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 9 из 10
+2025-10-31 00:53:53,036 - parsers.vacancy_aggregator - INFO - 📊 Итого: 9 вакансий
+2025-10-31 00:53:53,036 - handlers.search - INFO - 📊 Найдено: 9 вакансий
+2025-10-31 00:53:53,037 - modules.database - INFO - 💾 Результаты поиска сохранены для user_id: 746817432 (9 вакансий)
+2025-10-31 00:53:53,044 - modules.file_generator - INFO - ✅ Excel сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_005353.xlsx
+2025-10-31 00:53:53,080 - modules.file_generator - INFO - ✅ Word сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_005353.docx
+2025-10-31 00:53:53,263 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:53:53,264 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:53:53,270 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:53:53,515 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:53:53,515 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:53:53,515 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 00:53:53,515 - modules.filters - INFO - 🔧 Фильтр: 9 из 10 (релевантность)
+2025-10-31 00:53:53,515 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 9 из 10
+2025-10-31 00:53:53,515 - parsers.vacancy_aggregator - INFO - 📊 Итого: 9 вакансий
+2025-10-31 00:53:53,803 - aiogram.event - INFO - Update id=338105166 is handled. Duration 3958 ms by bot id=8452996400
+2025-10-31 00:55:46,129 - aiogram.event - INFO - Update id=338105167 is handled. Duration 209 ms by bot id=8452996400
+2025-10-31 00:55:47,546 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-31 00:55:47,627 - aiogram.event - INFO - Update id=338105168 is handled. Duration 81 ms by bot id=8452996400
+2025-10-31 00:55:50,880 - handlers.search - INFO - 📝 Пользователь 746817432: Я frontend разработчик с 3 годами опыта, пишу на JavaScript, React, TypeScript, CSS.
+Ищу работу в Са...
+2025-10-31 00:55:50,883 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 00:55:51,053 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я frontend разработчик с 3 годами опыта, пишу на JavaScript, React, TypeScript, ...
+2025-10-31 00:55:53,924 - modules.llm_processor - INFO - ✅ YandexGPT: frontend разработчик (Middle)
+2025-10-31 00:55:53,926 - handlers.search - INFO - ✅ Профиль: frontend разработчик
+2025-10-31 00:55:53,931 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 00:55:53,932 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:55:53,933 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:55:53,933 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:55:54,306 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:55:54,307 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:55:54,307 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 00:55:54,308 - modules.filters - INFO - 🔧 Фильтр: 9 из 10 (релевантность)
+2025-10-31 00:55:54,308 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 9 из 10
+2025-10-31 00:55:54,308 - parsers.vacancy_aggregator - INFO - 📊 Итого: 9 вакансий
+2025-10-31 00:55:54,308 - handlers.search - INFO - 📊 Найдено: 9 вакансий
+2025-10-31 00:55:54,312 - modules.database - INFO - 💾 Результаты поиска сохранены для user_id: 746817432 (9 вакансий)
+2025-10-31 00:55:54,322 - modules.file_generator - INFO - ✅ Excel сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_005554.xlsx
+2025-10-31 00:55:54,361 - modules.file_generator - INFO - ✅ Word сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_005554.docx
+2025-10-31 00:55:54,490 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:55:54,493 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:55:54,496 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:55:54,824 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:55:54,825 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:55:54,825 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 00:55:54,825 - modules.filters - INFO - 🔧 Фильтр: 9 из 10 (релевантность)
+2025-10-31 00:55:54,825 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 9 из 10
+2025-10-31 00:55:54,826 - parsers.vacancy_aggregator - INFO - 📊 Итого: 9 вакансий
+2025-10-31 00:55:55,342 - aiogram.event - INFO - Update id=338105169 is handled. Duration 4461 ms by bot id=8452996400
+2025-10-31 00:58:39,044 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-31 00:58:39,270 - aiogram.event - INFO - Update id=338105170 is handled. Duration 226 ms by bot id=8452996400
+2025-10-31 00:58:40,568 - handlers.search - INFO - 📝 Пользователь 746817432: Я DevOps инженер с 2 годами опыта в облачных технологиях.
+Работаю с Linux, Docker, Kubernetes, AWS, ...
+2025-10-31 00:58:40,571 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 00:58:40,665 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я DevOps инженер с 2 годами опыта в облачных технологиях.
+Работаю с Linux, Docke...
+2025-10-31 00:58:43,531 - modules.llm_processor - INFO - ✅ YandexGPT: DevOps инженер (Junior)
+2025-10-31 00:58:43,532 - handlers.search - INFO - ✅ Профиль: DevOps инженер
+2025-10-31 00:58:43,551 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 00:58:43,552 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:58:43,552 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:58:43,552 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:58:43,897 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:58:43,899 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:58:43,899 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 00:58:43,899 - modules.filters - INFO - 🔧 Фильтр: 10 из 10 (релевантность)
+2025-10-31 00:58:43,899 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 10 из 10
+2025-10-31 00:58:43,899 - parsers.vacancy_aggregator - INFO - 📊 Итого: 10 вакансий
+2025-10-31 00:58:43,899 - handlers.search - INFO - 📊 Найдено: 10 вакансий
+2025-10-31 00:58:43,913 - modules.database - INFO - 💾 Результаты поиска сохранены для user_id: 746817432 (10 вакансий)
+2025-10-31 00:58:43,921 - modules.file_generator - INFO - ✅ Excel сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_005843.xlsx
+2025-10-31 00:58:43,962 - modules.file_generator - INFO - ✅ Word сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_005843.docx
+2025-10-31 00:58:44,127 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 00:58:44,128 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 00:58:44,138 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 00:58:44,502 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:58:44,505 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 00:58:44,506 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 00:58:44,506 - modules.filters - INFO - 🔧 Фильтр: 10 из 10 (релевантность)
+2025-10-31 00:58:44,506 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 10 из 10
+2025-10-31 00:58:44,506 - parsers.vacancy_aggregator - INFO - 📊 Итого: 10 вакансий
+2025-10-31 00:58:44,813 - aiogram.event - INFO - Update id=338105171 is handled. Duration 4243 ms by bot id=8452996400
+2025-10-31 01:03:08,777 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:03:08,777 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:03:08,778 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:03:08,874 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:03:08,874 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:03:08,874 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:03:08,874 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:03:08,905 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:03:08,911 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:03:09,126 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:03:09,126 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:03:09,191 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:03:28,091 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 01:03:28,346 - aiogram.event - INFO - Update id=338105172 is handled. Duration 256 ms by bot id=8452996400
+2025-10-31 01:03:29,628 - handlers.search - INFO - 🚀 Пользователь 746817432 начал быстрый поиск
+2025-10-31 01:03:29,708 - aiogram.event - INFO - Update id=338105173 is handled. Duration 80 ms by bot id=8452996400
+2025-10-31 01:03:32,464 - handlers.search - INFO - 📝 Пользователь 746817432: Я frontend разработчик с 3 годами опыта, пишу на JavaScript, React, TypeScript, CSS.
+Ищу работу в Са...
+2025-10-31 01:03:32,467 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 01:03:32,650 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я frontend разработчик с 3 годами опыта, пишу на JavaScript, React, TypeScript, ...
+2025-10-31 01:03:35,476 - modules.llm_processor - INFO - ✅ YandexGPT: frontend разработчик (Middle)
+2025-10-31 01:03:35,479 - handlers.search - INFO - ✅ Профиль: frontend разработчик
+2025-10-31 01:03:35,483 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 01:03:35,487 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 01:03:35,489 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 01:03:35,489 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 01:03:35,791 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:03:35,793 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:03:35,793 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 01:03:35,793 - modules.filters - INFO - 🔧 Фильтр: 4 из 10 (локация: санкт-петербург или удалённо, релевант)
+2025-10-31 01:03:35,793 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 4 из 10
+2025-10-31 01:03:35,793 - parsers.vacancy_aggregator - INFO - 📊 Итого: 4 вакансий
+2025-10-31 01:03:35,794 - handlers.search - INFO - 📊 Найдено: 4 вакансий
+2025-10-31 01:03:35,799 - modules.database - INFO - 💾 Результаты поиска сохранены для user_id: 746817432 (4 вакансий)
+2025-10-31 01:03:35,813 - modules.file_generator - INFO - ✅ Excel сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_010335.xlsx
+2025-10-31 01:03:35,847 - modules.file_generator - INFO - ✅ Word сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_010335.docx
+2025-10-31 01:03:35,929 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 01:03:35,930 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 01:03:35,931 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 01:03:36,346 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:03:36,349 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:03:36,349 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 01:03:36,349 - modules.filters - INFO - 🔧 Фильтр: 4 из 10 (локация: санкт-петербург или удалённо, релевант)
+2025-10-31 01:03:36,349 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 4 из 10
+2025-10-31 01:03:36,349 - parsers.vacancy_aggregator - INFO - 📊 Итого: 4 вакансий
+2025-10-31 01:03:37,247 - aiogram.event - INFO - Update id=338105174 is handled. Duration 4783 ms by bot id=8452996400
+2025-10-31 01:12:17,597 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:12:17,597 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:12:17,599 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:12:17,699 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:12:17,699 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:12:17,699 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:12:17,699 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:12:17,733 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:12:17,739 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:12:17,981 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:12:17,981 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:12:18,050 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:12:22,835 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 01:12:23,074 - aiogram.event - INFO - Update id=338105175 is handled. Duration 240 ms by bot id=8452996400
+2025-10-31 01:12:35,778 - aiogram.event - INFO - Update id=338105176 is handled. Duration 195 ms by bot id=8452996400
+2025-10-31 01:12:52,125 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 01:12:52,347 - aiogram.event - INFO - Update id=338105177 is handled. Duration 223 ms by bot id=8452996400
+2025-10-31 01:12:54,492 - aiogram.event - INFO - Update id=338105178 is handled. Duration 156 ms by bot id=8452996400
+2025-10-31 01:12:59,831 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 01:12:59,925 - aiogram.event - INFO - Update id=338105179 is handled. Duration 94 ms by bot id=8452996400
+2025-10-31 01:13:01,186 - aiogram.event - INFO - Update id=338105180 is not handled. Duration 2 ms by bot id=8452996400
+2025-10-31 01:13:50,246 - aiogram.event - INFO - Update id=338105181 is handled. Duration 292 ms by bot id=8452996400
+2025-10-31 01:14:04,413 - handlers.search - INFO - 📝 Пользователь 746817432: Я senior backend разработчик с 5 годами опыта, специализируюсь на Python, Django, PostgreSQL.
+Ищу по...
+2025-10-31 01:14:04,415 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 01:14:04,502 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я senior backend разработчик с 5 годами опыта, специализируюсь на Python, Django...
+2025-10-31 01:14:07,480 - modules.llm_processor - INFO - ✅ YandexGPT: Senior backend разработчик (Senior)
+2025-10-31 01:14:07,480 - handlers.search - INFO - ✅ Профиль: Senior backend разработчик
+2025-10-31 01:14:07,483 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 01:14:07,484 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 01:14:07,484 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 01:14:07,484 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 01:14:07,760 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:14:07,760 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:14:07,760 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 01:14:07,760 - modules.filters - INFO - 🔧 Фильтр: 6 из 10 (локация: москва, релевант)
+2025-10-31 01:14:07,760 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 6 из 10
+2025-10-31 01:14:07,760 - parsers.vacancy_aggregator - INFO - 📊 Итого: 6 вакансий
+2025-10-31 01:14:07,760 - handlers.search - INFO - 📊 Найдено: 6 вакансий
+2025-10-31 01:14:07,761 - modules.database - INFO - 💾 Результаты поиска сохранены для user_id: 746817432 (6 вакансий)
+2025-10-31 01:14:07,770 - modules.file_generator - INFO - ✅ Excel сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_011407.xlsx
+2025-10-31 01:14:07,798 - modules.file_generator - INFO - ✅ Word сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_011407.docx
+2025-10-31 01:14:07,880 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 01:14:07,881 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 01:14:07,881 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 01:14:08,127 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:14:08,128 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:14:08,128 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 01:14:08,128 - modules.filters - INFO - 🔧 Фильтр: 6 из 10 (локация: москва, релевант)
+2025-10-31 01:14:08,128 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 6 из 10
+2025-10-31 01:14:08,128 - parsers.vacancy_aggregator - INFO - 📊 Итого: 6 вакансий
+2025-10-31 01:14:08,413 - aiogram.event - INFO - Update id=338105182 is handled. Duration 4001 ms by bot id=8452996400
+2025-10-31 01:17:47,817 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:17:47,817 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:17:47,818 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:17:47,921 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:17:47,922 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:17:47,922 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:17:47,922 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:17:47,955 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:17:47,961 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:17:48,178 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:17:48,179 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:17:48,239 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:17:48,319 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 01:17:48,660 - aiogram.event - INFO - Update id=338105183 is handled. Duration 340 ms by bot id=8452996400
+2025-10-31 01:18:01,207 - aiogram.event - INFO - Update id=338105184 is handled. Duration 202 ms by bot id=8452996400
+2025-10-31 01:18:30,434 - handlers.search - INFO - 📝 Пользователь 746817432: Я junior frontend разработчик, полгода опыта, учился на курсах.
+Владею HTML, CSS...
+2025-10-31 01:18:30,437 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 01:18:30,668 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я junior frontend разработчик, полгода опыта, учился на курсах.
+Владею HTML, CSS...
+2025-10-31 01:18:33,624 - modules.llm_processor - INFO - ✅ YandexGPT: frontend разработчик (Junior)
+2025-10-31 01:18:33,628 - handlers.search - INFO - ✓ Профиль: frontend разработчик
+2025-10-31 01:18:33,632 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 01:18:33,739 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 01:18:33,739 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 01:18:33,739 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 01:18:34,098 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:18:34,099 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:18:34,099 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 01:18:34,099 - modules.filters - INFO - 🔧 Фильтр: 3 из 10 (локация: москва, релевант)
+2025-10-31 01:18:34,099 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 3 из 10
+2025-10-31 01:18:34,099 - parsers.vacancy_aggregator - INFO - 📊 Итого: 3 вакансий
+2025-10-31 01:18:34,099 - handlers.search - INFO - 📊 Найдено: 3 вакансий
+2025-10-31 01:18:34,104 - modules.database - INFO - 💾 Результаты поиска сохранены для user_id: 746817432 (3 вакансий)
+2025-10-31 01:18:34,115 - modules.file_generator - INFO - ✅ Excel сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_011834.xlsx
+2025-10-31 01:18:34,147 - modules.file_generator - INFO - ✅ Word сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_011834.docx
+2025-10-31 01:18:34,943 - aiogram.event - INFO - Update id=338105185 is handled. Duration 4510 ms by bot id=8452996400
+2025-10-31 01:22:33,040 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:22:33,040 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:22:33,042 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:22:33,141 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:22:33,141 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:22:33,141 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:22:33,141 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:22:33,174 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:22:33,179 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:22:33,401 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:22:33,402 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:22:33,477 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:23:05,451 - aiogram.event - INFO - Update id=338105186 is handled. Duration 335 ms by bot id=8452996400
+2025-10-31 01:23:11,023 - handlers.search - INFO - 📝 Пользователь 746817432: Я junior frontend разработчик, полгода опыта, учился на курсах.
+Владею HTML, CSS...
+2025-10-31 01:23:11,025 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 01:23:11,129 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я junior frontend разработчик, полгода опыта, учился на курсах.
+Владею HTML, CSS...
+2025-10-31 01:23:13,897 - modules.llm_processor - INFO - ✅ YandexGPT: frontend разработчик (Junior)
+2025-10-31 01:23:13,900 - handlers.search - INFO - ✓ Профиль: frontend разработчик
+2025-10-31 01:23:13,902 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 01:23:14,014 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 01:23:14,015 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 01:23:14,015 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 01:23:14,327 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:23:14,328 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:23:14,328 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 01:23:14,329 - modules.filters - INFO - 🔧 Фильтр: 2 из 10 (опыт: 0.0 лет, локация: москва)
+2025-10-31 01:23:14,329 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 2 из 10
+2025-10-31 01:23:14,329 - parsers.vacancy_aggregator - INFO - 📊 Итого: 2 вакансий
+2025-10-31 01:23:14,329 - handlers.search - INFO - 📊 Найдено: 2 вакансий
+2025-10-31 01:23:14,335 - modules.database - INFO - 💾 Результаты поиска сохранены для user_id: 746817432 (2 вакансий)
+2025-10-31 01:23:14,352 - modules.file_generator - INFO - ✅ Excel сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_012314.xlsx
+2025-10-31 01:23:14,383 - modules.file_generator - INFO - ✅ Word сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_012314.docx
+2025-10-31 01:23:14,885 - aiogram.event - INFO - Update id=338105187 is handled. Duration 3863 ms by bot id=8452996400
+2025-10-31 01:27:10,535 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:27:10,535 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:27:10,536 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:27:10,630 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:27:10,630 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:27:10,630 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:27:10,630 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:27:10,662 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:27:10,667 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:27:10,881 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:27:10,882 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:27:10,963 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:27:15,021 - aiogram.event - INFO - Update id=338105188 is handled. Duration 326 ms by bot id=8452996400
+2025-10-31 01:27:19,228 - handlers.search - INFO - 📝 Пользователь 746817432: Я junior frontend разработчик, полгода опыта, учился на курсах.
+Владею HTML, CSS...
+2025-10-31 01:27:19,243 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 01:27:19,358 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я junior frontend разработчик, полгода опыта, учился на курсах.
+Владею HTML, CSS...
+2025-10-31 01:27:22,043 - modules.llm_processor - INFO - ✅ YandexGPT: frontend разработчик (Junior)
+2025-10-31 01:27:22,046 - handlers.search - INFO - ✓ Профиль: frontend разработчик
+2025-10-31 01:27:22,051 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 01:27:22,141 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 01:27:22,141 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 01:27:22,142 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 01:27:22,429 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:27:22,430 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:27:22,430 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 01:27:22,431 - modules.filters - INFO - 🔧 Фильтр: 2 из 10 (опыт: 0.5 лет)
+2025-10-31 01:27:22,431 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 2 из 10
+2025-10-31 01:27:22,431 - parsers.vacancy_aggregator - INFO - 📊 Итого: 2 вакансий
+2025-10-31 01:27:22,431 - handlers.search - INFO - 📊 Найдено: 2 вакансий
+2025-10-31 01:27:22,436 - modules.database - INFO - 💾 Результаты поиска сохранены для user_id: 746817432 (2 вакансий)
+2025-10-31 01:27:22,453 - modules.file_generator - INFO - ✅ Excel сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_012722.xlsx
+2025-10-31 01:27:22,485 - modules.file_generator - INFO - ✅ Word сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_012722.docx
+2025-10-31 01:27:22,944 - aiogram.event - INFO - Update id=338105189 is handled. Duration 3716 ms by bot id=8452996400
+2025-10-31 01:29:44,086 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:29:44,086 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:29:44,087 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:29:44,196 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:29:44,196 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:29:44,196 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:29:44,196 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:29:44,229 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:29:44,235 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:29:44,659 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:29:44,660 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:29:44,729 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:29:53,419 - aiogram.event - INFO - Update id=338105190 is handled. Duration 431 ms by bot id=8452996400
+2025-10-31 01:29:56,940 - handlers.search - INFO - 📝 Пользователь 746817432: Я junior frontend разработчик, полгода опыта, учился на курсах.
+Владею HTML, CSS...
+2025-10-31 01:29:56,943 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 01:29:57,058 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я junior frontend разработчик, полгода опыта, учился на курсах.
+Владею HTML, CSS...
+2025-10-31 01:30:00,336 - modules.llm_processor - INFO - ✅ YandexGPT: frontend разработчик (Junior)
+2025-10-31 01:30:00,338 - handlers.search - INFO - ✓ Профиль: frontend разработчик
+2025-10-31 01:30:00,345 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 01:30:00,465 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 01:30:00,465 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 01:30:00,466 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 01:30:01,239 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:30:01,240 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:30:01,240 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 01:30:01,242 - modules.filters - INFO - 🔧 Фильтр: 1 из 10 (опыт: 0.5 лет, пропущено: 8)
+2025-10-31 01:30:01,242 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 1 из 10
+2025-10-31 01:30:01,242 - parsers.vacancy_aggregator - INFO - 📊 Итого: 1 вакансий
+2025-10-31 01:30:01,242 - handlers.search - INFO - 📊 Найдено: 1 вакансий
+2025-10-31 01:30:01,247 - modules.database - INFO - 💾 Результаты поиска сохранены для user_id: 746817432 (1 вакансий)
+2025-10-31 01:30:01,264 - modules.file_generator - INFO - ✅ Excel сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_013001.xlsx
+2025-10-31 01:30:01,298 - modules.file_generator - INFO - ✅ Word сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_013001.docx
+2025-10-31 01:30:01,893 - aiogram.event - INFO - Update id=338105191 is handled. Duration 4954 ms by bot id=8452996400
+2025-10-31 01:30:31,362 - aiogram.event - INFO - Update id=338105192 is handled. Duration 400 ms by bot id=8452996400
+2025-10-31 01:30:33,655 - aiogram.event - INFO - Update id=338105193 is handled. Duration 165 ms by bot id=8452996400
+2025-10-31 01:32:15,109 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:32:15,109 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:32:15,110 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:32:15,208 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:32:15,208 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:32:15,208 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:32:15,208 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:32:15,239 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:32:15,245 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:32:15,644 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:32:15,644 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:32:15,710 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:32:20,171 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 01:32:20,571 - aiogram.event - INFO - Update id=338105194 is handled. Duration 399 ms by bot id=8452996400
+2025-10-31 01:32:24,237 - aiogram.event - INFO - Update id=338105195 is handled. Duration 211 ms by bot id=8452996400
+2025-10-31 01:33:28,115 - aiogram.event - INFO - Update id=338105196 is handled. Duration 401 ms by bot id=8452996400
+2025-10-31 01:33:29,671 - aiogram.event - INFO - Update id=338105197 is handled. Duration 163 ms by bot id=8452996400
+2025-10-31 01:33:38,587 - aiogram.event - INFO - Update id=338105198 is handled. Duration 93 ms by bot id=8452996400
+2025-10-31 01:33:43,965 - aiogram.event - INFO - Update id=338105199 is handled. Duration 103 ms by bot id=8452996400
+2025-10-31 01:33:47,698 - aiogram.event - INFO - Update id=338105200 is handled. Duration 158 ms by bot id=8452996400
+2025-10-31 01:35:02,083 - aiogram.event - INFO - Update id=338105201 is handled. Duration 597 ms by bot id=8452996400
+2025-10-31 01:35:03,823 - aiogram.event - INFO - Update id=338105202 is handled. Duration 522 ms by bot id=8452996400
+2025-10-31 01:35:06,051 - aiogram.event - INFO - Update id=338105203 is not handled. Duration 0 ms by bot id=8452996400
+2025-10-31 01:36:14,285 - aiogram.event - INFO - Update id=338105204 is handled. Duration 313 ms by bot id=8452996400
+2025-10-31 01:36:15,537 - aiogram.event - INFO - Update id=338105205 is handled. Duration 154 ms by bot id=8452996400
+2025-10-31 01:36:19,907 - aiogram.event - INFO - Update id=338105206 is not handled. Duration 0 ms by bot id=8452996400
+2025-10-31 01:39:04,211 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:39:04,211 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:39:04,212 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:39:04,279 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:39:04,279 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:39:04,280 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:39:04,280 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:39:04,301 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:39:04,307 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:39:04,722 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:39:04,723 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:39:04,800 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:39:09,368 - aiogram.event - INFO - Update id=338105207 is handled. Duration 326 ms by bot id=8452996400
+2025-10-31 01:39:20,573 - aiogram.event - INFO - Update id=338105208 is handled. Duration 209 ms by bot id=8452996400
+2025-10-31 01:39:25,399 - aiogram.event - INFO - Update id=338105209 is handled. Duration 103 ms by bot id=8452996400
+2025-10-31 01:39:49,115 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:39:49,115 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:39:49,115 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:39:49,224 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:39:49,224 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:39:49,224 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:39:49,224 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:39:49,253 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:39:49,259 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:39:49,651 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:39:49,651 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:39:49,715 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:41:06,344 - aiogram.event - INFO - Update id=338105210 is handled. Duration 369 ms by bot id=8452996400
+2025-10-31 01:41:09,053 - aiogram.event - INFO - Update id=338105211 is handled. Duration 239 ms by bot id=8452996400
+2025-10-31 01:41:13,069 - aiogram.event - INFO - Update id=338105212 is handled. Duration 118 ms by bot id=8452996400
+2025-10-31 01:42:53,497 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:42:53,497 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:42:53,497 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:42:53,606 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:42:53,606 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:42:53,606 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:42:53,606 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:42:53,638 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:42:53,645 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:42:54,051 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:42:54,051 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:42:54,117 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:42:57,162 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 01:42:57,484 - aiogram.event - INFO - Update id=338105213 is handled. Duration 321 ms by bot id=8452996400
+2025-10-31 01:43:00,302 - aiogram.event - INFO - Update id=338105214 is handled. Duration 287 ms by bot id=8452996400
+2025-10-31 01:43:04,163 - aiogram.event - INFO - Update id=338105215 is not handled. Duration 2 ms by bot id=8452996400
+2025-10-31 01:44:27,847 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:44:27,847 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:44:27,848 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:44:27,918 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:44:27,918 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:44:27,918 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:44:27,918 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:44:27,941 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:44:27,946 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:44:28,364 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:44:28,364 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:44:28,430 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:44:32,190 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 01:44:32,530 - aiogram.event - INFO - Update id=338105216 is handled. Duration 340 ms by bot id=8452996400
+2025-10-31 01:44:34,044 - aiogram.event - INFO - Update id=338105217 is handled. Duration 403 ms by bot id=8452996400
+2025-10-31 01:44:37,448 - aiogram.event - INFO - Update id=338105218 is not handled. Duration 0 ms by bot id=8452996400
+2025-10-31 01:45:31,176 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:45:31,176 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:45:31,177 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:45:31,242 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:45:31,243 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:45:31,243 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:45:31,243 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:45:31,263 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:45:31,268 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:45:31,665 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:45:31,665 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:45:31,732 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:45:34,704 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 01:45:35,050 - aiogram.event - INFO - Update id=338105219 is handled. Duration 346 ms by bot id=8452996400
+2025-10-31 01:45:36,292 - aiogram.event - INFO - Update id=338105220 is handled. Duration 218 ms by bot id=8452996400
+2025-10-31 01:45:38,626 - aiogram.event - INFO - Update id=338105221 is not handled. Duration 1 ms by bot id=8452996400
+2025-10-31 01:46:23,656 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:46:23,656 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:46:23,656 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:46:23,723 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:46:23,723 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:46:23,723 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:46:23,723 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:46:23,743 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:46:23,748 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:46:24,155 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:46:24,155 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:46:24,219 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:46:27,934 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 01:46:28,262 - aiogram.event - INFO - Update id=338105222 is handled. Duration 328 ms by bot id=8452996400
+2025-10-31 01:46:29,345 - aiogram.event - INFO - Update id=338105223 is handled. Duration 209 ms by bot id=8452996400
+2025-10-31 01:46:32,336 - aiogram.event - INFO - Update id=338105224 is not handled. Duration 3 ms by bot id=8452996400
+2025-10-31 01:47:39,658 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:47:39,658 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:47:39,658 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:47:39,729 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:47:39,729 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:47:39,729 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:47:39,729 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:47:39,749 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:47:39,755 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:47:40,164 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:47:40,164 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:47:40,230 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:47:44,302 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 01:47:44,715 - aiogram.event - INFO - Update id=338105225 is handled. Duration 414 ms by bot id=8452996400
+2025-10-31 01:47:46,151 - aiogram.event - INFO - Update id=338105226 is handled. Duration 247 ms by bot id=8452996400
+2025-10-31 01:47:49,349 - aiogram.event - INFO - Update id=338105227 is not handled. Duration 1 ms by bot id=8452996400
+2025-10-31 01:48:58,298 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:48:58,298 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:48:58,298 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:48:58,367 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:48:58,367 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:48:58,367 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:48:58,367 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:48:58,387 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:48:58,393 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:48:58,806 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:48:58,806 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:48:58,878 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:49:02,244 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 01:49:02,574 - aiogram.event - INFO - Update id=338105228 is handled. Duration 330 ms by bot id=8452996400
+2025-10-31 01:49:04,109 - aiogram.event - INFO - Update id=338105229 is handled. Duration 219 ms by bot id=8452996400
+2025-10-31 01:49:06,440 - aiogram.event - INFO - Update id=338105230 is not handled. Duration 0 ms by bot id=8452996400
+2025-10-31 01:52:01,080 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:52:01,080 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:52:01,080 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:52:01,153 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:52:01,153 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:52:01,153 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:52:01,153 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:52:01,174 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:52:01,180 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:52:01,568 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:52:01,568 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:52:01,631 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:52:03,937 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 01:52:04,246 - aiogram.event - INFO - Update id=338105231 is handled. Duration 309 ms by bot id=8452996400
+2025-10-31 01:52:05,517 - aiogram.event - INFO - Update id=338105232 is handled. Duration 205 ms by bot id=8452996400
+2025-10-31 01:52:09,516 - aiogram.event - INFO - Update id=338105233 is not handled. Duration 0 ms by bot id=8452996400
+2025-10-31 01:52:17,634 - aiogram.event - INFO - Update id=338105234 is handled. Duration 177 ms by bot id=8452996400
+2025-10-31 01:52:18,180 - aiogram.event - INFO - Update id=338105235 is handled. Duration 175 ms by bot id=8452996400
+2025-10-31 01:52:19,439 - aiogram.event - INFO - Update id=338105236 is handled. Duration 162 ms by bot id=8452996400
+2025-10-31 01:52:20,636 - aiogram.event - INFO - Update id=338105237 is handled. Duration 171 ms by bot id=8452996400
+2025-10-31 01:52:21,510 - aiogram.event - INFO - Update id=338105238 is handled. Duration 170 ms by bot id=8452996400
+2025-10-31 01:52:47,629 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:52:47,629 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:52:47,629 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:52:47,699 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:52:47,699 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:52:47,700 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:52:47,700 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:52:47,719 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:52:47,725 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:52:48,025 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:52:48,027 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:52:48,103 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:52:48,221 - handlers.search - INFO - 🔍 /search из 746817432
+2025-10-31 01:52:48,585 - aiogram.event - INFO - Update id=338105239 is handled. Duration 364 ms by bot id=8452996400
+2025-10-31 01:52:57,433 - handlers.search - INFO - 📝 Профиль от 746817432: Я студент 3 курса, изучаю Python и Java. 
+В университете учу...
+2025-10-31 01:52:57,435 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 01:52:57,518 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я студент 3 курса, изучаю Python и Java. 
+В университете учусь на разработчика, ...
+2025-10-31 01:53:00,737 - modules.llm_processor - INFO - ✅ YandexGPT: разработчик (Junior)
+2025-10-31 01:53:00,739 - handlers.search - INFO - ✓ Профиль: разработчик
+2025-10-31 01:53:00,743 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 01:53:00,854 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 01:53:00,856 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 01:53:00,856 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 01:53:02,025 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:53:02,027 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:53:02,027 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 01:53:02,029 - modules.filters - INFO - 🔧 Фильтр: 3 из 10 (опыт: 3.0 лет, пропущено: 7)
+2025-10-31 01:53:02,029 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 3 из 10
+2025-10-31 01:53:02,029 - parsers.vacancy_aggregator - INFO - 📊 Итого: 3 вакансий
+2025-10-31 01:53:02,030 - handlers.search - INFO - 📊 Найдено: 3 вакансий
+2025-10-31 01:53:02,032 - modules.database - INFO - 💾 Результаты поиска сохранены для user_id: 746817432 (3 вакансий)
+2025-10-31 01:53:02,041 - modules.file_generator - INFO - ✅ Excel сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_015302.xlsx
+2025-10-31 01:53:02,074 - modules.file_generator - INFO - ✅ Word сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_015302.docx
+2025-10-31 01:53:02,581 - aiogram.event - INFO - Update id=338105240 is handled. Duration 5149 ms by bot id=8452996400
+2025-10-31 01:55:47,461 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2025-10-31 01:55:47,462 - aiogram.dispatcher - INFO - Polling stopped for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:55:47,462 - aiogram.dispatcher - INFO - Polling stopped
+2025-10-31 01:55:47,713 - __main__ - INFO - 👋 Бот остановлен
+2025-10-31 01:55:47,863 - modules.database - INFO - 🔒 БД закрыта
+2025-10-31 01:55:47,863 - modules.database - INFO - 🔒 БД закрыта
+2025-10-31 01:56:30,944 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:56:30,944 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:56:30,945 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:56:31,009 - modules.database - INFO - ✅ Таблицы созданы/проверены
+2025-10-31 01:56:31,009 - modules.database - INFO - ✅ База данных инициализирована: db.sqlite3
+2025-10-31 01:56:31,009 - modules.llm_processor - INFO - ✅ YandexGPT инициализирован (с IAM токеном)
+2025-10-31 01:56:31,009 - modules - INFO - ✅ Пакет modules загружен
+2025-10-31 01:56:31,029 - __main__ - INFO - 🚀 Запуск бота...
+2025-10-31 01:56:31,034 - __main__ - INFO - 📡 Бот подключился к Telegram
+2025-10-31 01:56:31,444 - __main__ - INFO - ✅ Бот готов! (@my_freelance_helper_bot)
+2025-10-31 01:56:31,445 - aiogram.dispatcher - INFO - Start polling
+2025-10-31 01:56:31,513 - aiogram.dispatcher - INFO - Run polling for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 01:56:35,391 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 01:56:35,704 - aiogram.event - INFO - Update id=338105241 is handled. Duration 313 ms by bot id=8452996400
+2025-10-31 01:56:46,028 - aiogram.event - INFO - Update id=338105242 is handled. Duration 195 ms by bot id=8452996400
+2025-10-31 01:56:53,400 - handlers.search - INFO - 📝 Профиль от 746817432: Я студент 3 курса, изучаю Python и Java. 
+В университете учу...
+2025-10-31 01:56:53,401 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 01:56:53,496 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я студент 3 курса, изучаю Python и Java. 
+В университете учусь на разработчика, ...
+2025-10-31 01:56:56,649 - modules.llm_processor - INFO - ✅ YandexGPT: разработчик (Junior)
+2025-10-31 01:56:56,652 - handlers.search - INFO - ✓ Профиль: разработчик
+2025-10-31 01:56:56,655 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 01:56:56,748 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 01:56:56,749 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 01:56:56,749 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 01:56:57,459 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:56:57,461 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 01:56:57,461 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 01:56:57,464 - modules.filters - INFO - 🔧 Фильтр: 3 из 10 (опыт: 3.0 лет, пропущено: 7)
+2025-10-31 01:56:57,464 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 3 из 10
+2025-10-31 01:56:57,464 - parsers.vacancy_aggregator - INFO - 📊 Итого: 3 вакансий
+2025-10-31 01:56:57,464 - handlers.search - INFO - 📊 Найдено: 3 вакансий
+2025-10-31 01:56:57,469 - modules.database - INFO - 💾 Результаты поиска сохранены для user_id: 746817432 (3 вакансий)
+2025-10-31 01:56:57,484 - modules.file_generator - INFO - ✅ Excel сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_015657.xlsx
+2025-10-31 01:56:57,517 - modules.file_generator - INFO - ✅ Word сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_015657.docx
+2025-10-31 01:56:58,035 - aiogram.event - INFO - Update id=338105243 is handled. Duration 4635 ms by bot id=8452996400
+2025-10-31 01:59:43,351 - handlers.start - INFO - 👋 Новый пользователь: 746817432
+2025-10-31 01:59:43,659 - aiogram.event - INFO - Update id=338105244 is handled. Duration 308 ms by bot id=8452996400
+2025-10-31 01:59:47,703 - aiogram.event - INFO - Update id=338105245 is handled. Duration 172 ms by bot id=8452996400
+2025-10-31 01:59:49,646 - aiogram.event - INFO - Update id=338105246 is handled. Duration 175 ms by bot id=8452996400
+2025-10-31 01:59:51,085 - aiogram.event - INFO - Update id=338105247 is handled. Duration 180 ms by bot id=8452996400
+2025-10-31 01:59:55,017 - aiogram.event - INFO - Update id=338105248 is handled. Duration 287 ms by bot id=8452996400
+2025-10-31 01:59:56,471 - aiogram.event - INFO - Update id=338105249 is handled. Duration 445 ms by bot id=8452996400
+2025-10-31 02:00:05,559 - handlers.search - INFO - 📝 Профиль от 746817432: Я студент 3 курса, изучаю Python и Java. 
+В университете учу...
+2025-10-31 02:00:05,561 - modules.database - INFO - 💾 Описание сохранено для user_id: 746817432
+2025-10-31 02:00:05,667 - modules.llm_processor - INFO - 📝 Парсинг через YandexGPT: Я студент 3 курса, изучаю Python и Java. 
+В университете учусь на разработчика, ...
+2025-10-31 02:00:08,866 - modules.llm_processor - INFO - ✅ YandexGPT: разработчик (Junior)
+2025-10-31 02:00:08,868 - handlers.search - INFO - ✓ Профиль: разработчик
+2025-10-31 02:00:08,870 - modules.database - INFO - 💾 Профиль сохранен для user_id: 746817432
+2025-10-31 02:00:08,961 - parsers.vacancy_aggregator - INFO - ✅ Kwork подключен
+2025-10-31 02:00:08,962 - parsers.vacancy_aggregator - INFO - ✅ FL подключен
+2025-10-31 02:00:08,962 - parsers.vacancy_aggregator - INFO - 🔍 Ищу на HH.ru...
+2025-10-31 02:00:09,903 - parsers.hh - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 02:00:09,903 - parsers.vacancy_aggregator - INFO - ✅ HH.ru: 10 вакансий
+2025-10-31 02:00:09,903 - parsers.vacancy_aggregator - INFO - 📊 Получено: 10 вакансий из всех источников
+2025-10-31 02:00:09,903 - modules.filters - INFO - 🔧 Фильтр: 3 из 10 (опыт: 3.0 лет, пропущено: 7)
+2025-10-31 02:00:09,903 - parsers.vacancy_aggregator - INFO - 🔧 Отфильтровано: 3 из 10
+2025-10-31 02:00:09,903 - parsers.vacancy_aggregator - INFO - 📊 Итого: 3 вакансий
+2025-10-31 02:00:09,903 - handlers.search - INFO - 📊 Найдено: 3 вакансий
+2025-10-31 02:00:09,904 - modules.database - INFO - 💾 Результаты поиска сохранены для user_id: 746817432 (3 вакансий)
+2025-10-31 02:00:09,908 - modules.file_generator - INFO - ✅ Excel сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_020009.xlsx
+2025-10-31 02:00:09,924 - modules.file_generator - INFO - ✅ Word сохранен: /Users/mariavakulenko/PycharmProjects/PythonProject1/vacancies_20251031_020009.docx
+2025-10-31 02:00:10,398 - aiogram.event - INFO - Update id=338105250 is handled. Duration 4839 ms by bot id=8452996400
+2025-10-31 02:03:10,889 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2025-10-31 02:03:10,890 - aiogram.dispatcher - INFO - Polling stopped for bot @my_freelance_helper_bot id=8452996400 - 'Мой Фриланс Ассистент'
+2025-10-31 02:03:10,890 - aiogram.dispatcher - INFO - Polling stopped
+2025-10-31 02:03:11,142 - __main__ - INFO - 👋 Бот остановлен
+2025-10-31 02:03:11,320 - modules.database - INFO - 🔒 БД закрыта
+2025-10-31 02:03:11,320 - modules.database - INFO - 🔒 БД закрыта
